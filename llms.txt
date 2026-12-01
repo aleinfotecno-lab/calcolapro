@@ -14,7 +14,7 @@ CalcolaPro e' un sito italiano di calcolatori gratuiti rivolto a lavoratori dipe
 - https://calcolapro.it/calcolo-isee.html — Simula il valore ISEE e verifica le soglie per agevolazioni ed esoneri
 - https://calcolapro.it/affitto.html — Calcola l'affitto massimo sostenibile in base al reddito (regola del 30%)
 - https://calcolapro.it/iva.html — Aggiungi o scorpora IVA al 4%, 5%, 10% o 22%
-- https://calcolapro.it/chilometrico.html — Calcola il rimborso chilometrico con le tabelle ACI 2026 per auto, moto e ciclomotori
+- https://calcolapro.it/chilometrico.html — Calcola il rimborso chilometrico scegliendo marca e modello: costo al km delle tabelle ACI 2026 in Gazzetta Ufficiale (GU 297 del 23/12/2025) per circa 5.000 auto, moto, scooter e ciclomotori
 - https://calcolapro.it/tdee.html — Calcola il fabbisogno calorico giornaliero (TDEE) con la formula di Mifflin-St Jeor
 - https://calcolapro.it/bmi.html — Calcola l'Indice di Massa Corporea (BMI) e la classificazione OMS
 - https://calcolapro.it/calcolatore-interessi-conto-deposito.html — Calcola il rendimento netto di un conto deposito con tassazione al 26%

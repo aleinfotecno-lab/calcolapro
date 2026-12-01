@@ -1617,39 +1617,75 @@
     },
     {
       "file": "/chilometrico.html",
-      "caso": "Cinquecento chilometri al mese con auto di media cilindrata",
-      "norma": "Art. 51 c.5 TUIR: il rimborso chilometrico non concorre al reddito se calcolato sulle tabelle ACI (GU 297 del 23/12/2025). 500 km x 0,4344 = 217,20; su base mensile la proiezione annua e' x12",
-      "campi": { "veicolo": "auto", "cilindrata": "0.4344", "km": 500, "periodo": "22", "percentuale": "1" },
-      "attesi": { "priceOut": 217.2, "kmOut": 500, "lordo12Out": 2606.4 }
+      "caso": "Cinquecento chilometri al mese con una Fiat Panda 1.2",
+      "norma": "Art. 51 c.5 TUIR e Tabelle ACI 2026, GU n. 297 del 23/12/2025, S.O. n. 40: FIAT PANDA 1.2 69CV (id 23521, benzina fuori produzione) costa 0,3642 euro/km. 500 x 0,3642 = 182,10; su base mensile la proiezione annua e' x12 = 2.185,20",
+      "campi": { "veicolo": "auto", "marca": "FIAT", "modello": "23521", "km": 500, "periodo": "22", "percentuale": "1" },
+      "attesi": { "tarifOut": 0.3642, "priceOut": 182.1, "kmOut": 500, "lordo12Out": 2185.2 }
     },
     {
       "file": "/chilometrico.html",
       "caso": "Un solo chilometro: il rimborso minimo non si perde nell'arrotondamento",
-      "norma": "Tariffa ACI piu' bassa del listino (fino a 1000 cc): 1 km x 0,3676 = 0,3676, mostrato come 0,37. Su singola trasferta la proiezione annua e' su 264 giornate lavorative: 0,3676 x 264 = 97,05",
-      "campi": { "veicolo": "auto", "cilindrata": "0.3676", "km": 1, "periodo": "1", "percentuale": "1" },
-      "attesi": { "priceOut": 0.37, "kmOut": 1, "lordo12Out": 97.05 }
+      "norma": "Tabelle ACI 2026, GU n. 297 del 23/12/2025, S.O. n. 40: TOYOTA YARIS 1.0 72CV (id 26889) 0,3748 euro/km. 1 km = 0,3748, mostrato come 0,37. Su singola trasferta la proiezione annua e' su 264 giornate: 0,3748 x 264 = 98,95",
+      "campi": { "veicolo": "auto", "marca": "TOYOTA", "modello": "26889", "km": 1, "periodo": "1", "percentuale": "1" },
+      "attesi": { "tarifOut": 0.3748, "priceOut": 0.37, "kmOut": 1, "lordo12Out": 98.95 }
     },
     {
       "file": "/chilometrico.html",
       "caso": "Base annua: la proiezione non deve moltiplicare una seconda volta",
-      "norma": "3.000 km gia' riferiti all'anno lavorativo x 0,6030 (oltre 2000 cc) = 1.809. Con periodo annuale la proiezione coincide col rimborso, non lo moltiplica per 264",
+      "norma": "Tabelle ACI 2026, GU n. 297 del 23/12/2025, S.O. n. 40: VOLKSWAGEN GOLF VIII 1.5 TSI 115CV (id 30778) 0,5568 euro/km. 3.000 km gia' riferiti all'anno x 0,5568 = 1.670,40. Con periodo annuale la proiezione coincide col rimborso, non lo moltiplica per 264",
       "note": "E' la trappola tipica di questi calcolatori: applicare la proiezione anche quando il periodo scelto e' gia' l'anno.",
-      "campi": { "veicolo": "auto", "cilindrata": "0.6030", "km": 3000, "periodo": "264", "percentuale": "1" },
-      "attesi": { "priceOut": 1809, "lordo12Out": 1809 }
+      "campi": { "veicolo": "auto", "marca": "VOLKSWAGEN", "modello": "30778", "km": 3000, "periodo": "264", "percentuale": "1" },
+      "attesi": { "tarifOut": 0.5568, "priceOut": 1670.4, "lordo12Out": 1670.4 }
     },
     {
       "file": "/chilometrico.html",
-      "caso": "Datore che rimborsa solo la meta': su base settimanale",
-      "norma": "1.000 km x 0,5030 (1601-2000 cc) x 50% = 251,50 a settimana; la proiezione annua su base settimanale e' x52 = 13.078",
-      "campi": { "veicolo": "auto", "cilindrata": "0.5030", "km": 1000, "periodo": "5", "percentuale": "0.5" },
-      "attesi": { "priceOut": 251.5, "lordo12Out": 13078 }
+      "caso": "Datore che rimborsa solo la meta': gasolio, su base settimanale",
+      "norma": "Tabelle ACI 2026, GU n. 297 del 23/12/2025, S.O. n. 40: JEEP RENEGADE 1.6 MJT 120CV (id 21730, gasolio) 0,4510 euro/km. 1.000 km x 0,4510 x 50% = 225,50 a settimana; la proiezione annua su base settimanale e' x52 = 11.726",
+      "campi": { "veicolo": "auto", "marca": "JEEP", "modello": "21730", "km": 1000, "periodo": "5", "percentuale": "0.5" },
+      "attesi": { "tarifOut": 0.451, "priceOut": 225.5, "lordo12Out": 11726 }
     },
     {
       "file": "/chilometrico.html",
       "caso": "Chilometri con i decimali e rimborso al 75%",
-      "norma": "123,45 km x 0,4344 x 75% = 40,22. I decimali del contachilometri sono legittimi e non vanno troncati: 123 km darebbero 40,07",
-      "campi": { "veicolo": "auto", "cilindrata": "0.4344", "km": 123.45, "periodo": "1", "percentuale": "0.75" },
-      "attesi": { "priceOut": 40.22, "kmOut": 123.45, "lordo12Out": 10618.08 }
+      "norma": "Tabelle ACI 2026, GU n. 297 del 23/12/2025, S.O. n. 40: PEUGEOT 208 1.2 PURETECH 110CV (id 22212) 0,4054 euro/km. 123,45 x 0,4054 x 75% = 37,53; proiezione su 264 giornate = 9.909,23. I decimali del contachilometri sono legittimi: 123 km darebbero 37,40",
+      "campi": { "veicolo": "auto", "marca": "PEUGEOT", "modello": "22212", "km": 123.45, "periodo": "1", "percentuale": "0.75" },
+      "attesi": { "priceOut": 37.53, "kmOut": 123.45, "lordo12Out": 9909.23 }
+    },
+    {
+      "file": "/chilometrico.html",
+      "caso": "Moto: il costo viene dalla tabella dei motoveicoli, non da quella delle auto",
+      "norma": "Tabelle ACI 2026, GU n. 297 del 23/12/2025, S.O. n. 40, sezione Motoveicoli/Motocicli: YAMAHA TRACER 900 115 CV (id 24248) 0,3319 euro/km. 200 km x 0,3319 = 66,38",
+      "campi": { "veicolo": "moto", "marca": "YAMAHA", "modello": "24248", "km": 200, "periodo": "1", "percentuale": "1" },
+      "attesi": { "tarifOut": 0.3319, "priceOut": 66.38 }
+    },
+    {
+      "file": "/chilometrico.html",
+      "caso": "Ciclomotore: prima c'era una tariffa unica di 0,15 senza fonte",
+      "norma": "Tabelle ACI 2026, GU n. 297 del 23/12/2025, S.O. n. 40, sezione Motoveicoli/Ciclomotori: PIAGGIO LIBERTY 4T 50 (id 12084) 0,1602 euro/km. 100 km al mese x 0,1602 = 16,02; x12 = 192,24",
+      "campi": { "veicolo": "ciclomotore", "marca": "PIAGGIO", "modello": "12084", "km": 100, "periodo": "22", "percentuale": "1" },
+      "attesi": { "tarifOut": 0.1602, "priceOut": 16.02, "lordo12Out": 192.24 }
+    },
+    {
+      "file": "/chilometrico.html",
+      "caso": "Controprova: costo al km scritto a mano, senza scegliere il modello",
+      "norma": "Se la versione non e' in tabella l'utente scrive il valore del datore di lavoro: 100 km x 0,50 = 50,00; proiezione su 264 giornate = 13.200. La formula non cambia, cambia solo da dove arriva il costo",
+      "campi": { "km": 100, "tariffa": "0.5", "periodo": "1", "percentuale": "1" },
+      "attesi": { "tarifOut": 0.5, "priceOut": 50, "lordo12Out": 13200 }
+    },
+    {
+      "file": "/chilometrico.html",
+      "caso": "Nessun modello e nessun costo: errore, non una tariffa di ripiego",
+      "norma": "Prima un costo mancante ripiegava in silenzio su 0,4344, un valore senza fonte: il rimborso sembrava giusto e non lo era",
+      "campi": { "km": 100 },
+      "erroreSu": "tariffa"
+    },
+    {
+      "file": "/chilometrico.html",
+      "caso": "Cambiare marca azzera il costo del modello scelto prima",
+      "norma": "Scelta la Panda (0,3642) e poi cambiata la marca in DACIA senza scegliere il modello, il costo della Panda non deve restare nel campo: il rimborso uscirebbe con il costo di un'auto diversa",
+      "campi": { "veicolo": "auto", "marca": "FIAT", "modello": "23521", "km": 100 },
+      "pre": ["(function(){var m=document.getElementById('marca');m.value='DACIA';m.dispatchEvent(new Event('change',{bubbles:true}));})()"],
+      "erroreSu": "tariffa"
     },
     {
       "file": "/partitaiva.html",
