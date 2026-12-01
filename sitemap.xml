@@ -354,6 +354,14 @@
     <priority>0.9</priority>
   </url>
 
+  <!-- FIRR Enasarco calcolatore (agenti di commercio) -->
+  <url>
+    <loc>https://calcolapro.it/calcolo-firr-enasarco.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
   <!-- Interessi di Mora calcolatore (B2B alto CPM) -->
   <url>
     <loc>https://calcolapro.it/calcolo-interessi-mora.html</loc>

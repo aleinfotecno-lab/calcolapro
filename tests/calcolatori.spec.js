@@ -15,7 +15,7 @@ const allPages = [
   // Calcolatori aggiunti nelle sessioni successive
   '/calcolo-naspi.html', '/calcolo-malattia-inps.html', '/calcolo-maternita-inps.html',
   '/calcolo-bollo-auto.html', '/calcolo-costo-lavoro.html', '/calcolo-interessi-mora.html',
-  '/calcolo-prestazione-occasionale.html', '/calcolo-preavviso.html',
+  '/calcolo-prestazione-occasionale.html', '/calcolo-preavviso.html', '/calcolo-firr-enasarco.html',
   '/calcolo-fondo-pensione.html', '/calcolo-plusvalenza-immobiliare.html',
   '/calcolo-locazioni-brevi.html', '/calcolo-detrazioni-730.html',
   '/divisione-conto.html', '/calcolatore-percentuale.html',

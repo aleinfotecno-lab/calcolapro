@@ -2774,6 +2774,98 @@
       "campi": { "ral": 20000, "mensilita": 13, "regione": "calabria", "figli": 0, "coniuge": 0, "addComunale": 0.5 },
       "attesi": { "rBonus": 872 },
       "visibili": ["rowBonus"]
+    },
+
+    {
+      "file": "/calcolo-firr-enasarco.html",
+      "caso": "Commercio 2026, monomandatario con 30.000 euro di provvigioni",
+      "norma": "Enasarco, pagina FIRR e Agenti FNAARC: AEC commercio 2025, soglie dal 1/1/2026 monomandatario 24.000/36.000, plurimandatario 12.000/18.000; aliquote 4%, 2%, 1%. 24.000 x 4% = 960; 6.000 x 2% = 120; niente oltre 36.000: 1.080",
+      "campi": { "regole": "commercio2026", "tipo": "mono", "mesi": 12, "provvigioni": 30000 },
+      "attesi": { "priceOut": 1080, "q1Out": 960, "q2Out": 120, "q3Out": 0 }
+    },
+    {
+      "file": "/calcolo-firr-enasarco.html",
+      "caso": "Controprova: stesse provvigioni nel commercio fino al 2025, con le soglie vecchie",
+      "norma": "Agenti FNAARC: soglie precedenti valide fino al 31/12/2025, soglie 12.400/18.600 (mono) e 6.200/9.300 (pluri), aliquote 4%, 2%, 1%. 12.400 x 4% = 496; 6.200 x 2% = 124; 11.400 x 1% = 114: 734",
+      "campi": { "regole": "commercio2025", "tipo": "mono", "mesi": 12, "provvigioni": 30000 },
+      "attesi": { "priceOut": 734, "q1Out": 496, "q2Out": 124, "q3Out": 114 }
+    },
+    {
+      "file": "/calcolo-firr-enasarco.html",
+      "caso": "Industria, monomandatario: l'accordo 2014 non e' cambiato nel 2026",
+      "norma": "Enasarco, pagina FIRR, AEC industria 2014: soglie 12.400/18.600 (mono) e 6.200/9.300 (pluri), aliquote 4%, 2%, 1%. 496 + 124 + 114 = 734",
+      "campi": { "regole": "industria", "tipo": "mono", "mesi": 12, "provvigioni": 30000 },
+      "attesi": { "priceOut": 734 }
+    },
+    {
+      "file": "/calcolo-firr-enasarco.html",
+      "caso": "Commercio 2026, plurimandatario: soglie dimezzate",
+      "norma": "Enasarco, pagina FIRR e Agenti FNAARC: AEC commercio 2025, soglie dal 1/1/2026 monomandatario 24.000/36.000, plurimandatario 12.000/18.000; aliquote 4%, 2%, 1%. 12.000 x 4% = 480; 6.000 x 2% = 120; 12.000 x 1% = 120: 720",
+      "campi": { "regole": "commercio2026", "tipo": "pluri", "mesi": 12, "provvigioni": 30000 },
+      "attesi": { "priceOut": 720, "q1Out": 480, "q2Out": 120, "q3Out": 120 }
+    },
+    {
+      "file": "/calcolo-firr-enasarco.html",
+      "caso": "Industria, plurimandatario",
+      "norma": "Enasarco, pagina FIRR, AEC industria 2014: soglie 12.400/18.600 (mono) e 6.200/9.300 (pluri), aliquote 4%, 2%, 1%. 6.200 x 4% = 248; 3.100 x 2% = 62; 20.700 x 1% = 207: 517",
+      "campi": { "regole": "industria", "tipo": "pluri", "mesi": 12, "provvigioni": 30000 },
+      "attesi": { "priceOut": 517, "q1Out": 248, "q2Out": 62, "q3Out": 207 }
+    },
+    {
+      "file": "/calcolo-firr-enasarco.html",
+      "caso": "Soglia del primo scaglione, lato sotto: 24.000 euro tutti al 4%",
+      "norma": "Enasarco, pagina FIRR e Agenti FNAARC: AEC commercio 2025, soglie dal 1/1/2026 monomandatario 24.000/36.000, plurimandatario 12.000/18.000; aliquote 4%, 2%, 1%. 24.000 x 4% = 960, secondo scaglione vuoto",
+      "campi": { "regole": "commercio2026", "tipo": "mono", "mesi": 12, "provvigioni": 24000 },
+      "attesi": { "priceOut": 960, "q2Out": 0 }
+    },
+    {
+      "file": "/calcolo-firr-enasarco.html",
+      "caso": "Soglia del primo scaglione, lato sopra: un euro in piu' va al 2%",
+      "norma": "Enasarco, pagina FIRR e Agenti FNAARC: AEC commercio 2025, soglie dal 1/1/2026 monomandatario 24.000/36.000, plurimandatario 12.000/18.000; aliquote 4%, 2%, 1%. 24.000 x 4% = 960; 1 x 2% = 0,02: 960,02",
+      "campi": { "regole": "commercio2026", "tipo": "mono", "mesi": 12, "provvigioni": 24001 },
+      "attesi": { "priceOut": 960.02, "q2Out": 0.02 }
+    },
+    {
+      "file": "/calcolo-firr-enasarco.html",
+      "caso": "Soglia del secondo scaglione: oltre 36.000 si scende all'1%",
+      "norma": "Enasarco, pagina FIRR e Agenti FNAARC: AEC commercio 2025, soglie dal 1/1/2026 monomandatario 24.000/36.000, plurimandatario 12.000/18.000; aliquote 4%, 2%, 1%. 960 + 12.000 x 2% = 240; 1 x 1% = 0,01: 1.200,01",
+      "campi": { "regole": "commercio2026", "tipo": "mono", "mesi": 12, "provvigioni": 36001 },
+      "attesi": { "priceOut": 1200.01, "q2Out": 240, "q3Out": 0.01 }
+    },
+    {
+      "file": "/calcolo-firr-enasarco.html",
+      "caso": "Mandato di 6 mesi: soglie ridotte in proporzione",
+      "norma": "Enasarco, pagina FIRR e Agenti FNAARC: AEC commercio 2025, soglie dal 1/1/2026 monomandatario 24.000/36.000, plurimandatario 12.000/18.000; aliquote 4%, 2%, 1%. Enasarco: il contributo tiene conto dei mesi di durata del rapporto; soglie x 6/12 = 12.000 e 18.000. 12.000 x 4% = 480; 3.000 x 2% = 60: 540",
+      "campi": { "regole": "commercio2026", "tipo": "mono", "mesi": 6, "provvigioni": 15000 },
+      "attesi": { "priceOut": 540, "q1Out": 480, "q2Out": 60 }
+    },
+    {
+      "file": "/calcolo-firr-enasarco.html",
+      "caso": "Controprova del pro rata: stesse provvigioni con il mandato di un anno intero",
+      "norma": "Enasarco, pagina FIRR e Agenti FNAARC: AEC commercio 2025, soglie dal 1/1/2026 monomandatario 24.000/36.000, plurimandatario 12.000/18.000; aliquote 4%, 2%, 1%. 15.000 restano tutti sotto 24.000: 15.000 x 4% = 600",
+      "campi": { "regole": "commercio2026", "tipo": "mono", "mesi": 12, "provvigioni": 15000 },
+      "attesi": { "priceOut": 600, "q2Out": 0 }
+    },
+    {
+      "file": "/calcolo-firr-enasarco.html",
+      "caso": "Industria, plurimandatario per 6 mesi",
+      "norma": "Enasarco, pagina FIRR, AEC industria 2014: plurimandatario 6.200/9.300 x 6/12 = 3.100/4.650. 3.100 x 4% = 124; 1.550 x 2% = 31; 5.350 x 1% = 53,50: 208,50",
+      "campi": { "regole": "industria", "tipo": "pluri", "mesi": 6, "provvigioni": 10000 },
+      "attesi": { "priceOut": 208.5, "q3Out": 53.5 }
+    },
+    {
+      "file": "/calcolo-firr-enasarco.html",
+      "caso": "Provvigioni non indicate: errore, non un FIRR di zero euro",
+      "norma": "Un campo dimenticato non deve produrre un risultato che sembra una risposta",
+      "campi": { "provvigioni": "" },
+      "erroreSu": "provvigioni"
+    },
+    {
+      "file": "/calcolo-firr-enasarco.html",
+      "caso": "Tredici mesi in un anno: errore",
+      "norma": "Le soglie si riproporzionano su 12 mesi: con 13 il calcolatore alzerebbe le soglie oltre quelle dell'accordo",
+      "campi": { "mesi": 13, "provvigioni": 30000 },
+      "erroreSu": "mesi"
     }
   ]
 }
