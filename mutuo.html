@@ -301,31 +301,7 @@
         </div>
       </div>
 
-      <!-- Amazon card dopo risultato -->
-      <div class="amz-card">
-        <div class="amz-card-logo">📦</div>
-        <div class="amz-card-text">
-          <div class="amz-label">Consigliato da CalcolaPro</div>
-          <div class="amz-title">Amazon Prime — 30 giorni gratis</div>
-          <div class="amz-desc">Spedizioni rapide e gratuite, Prime Video, musica e molto altro. Prova senza impegno.</div>
-        </div>
-        <a href="https://www.amazon.it/amazonprime?tag=calcolapro-21" class="amz-card-btn" target="_blank" rel="noopener sponsored">Prova gratis →</a>
-      </div>
 
-
-      <div class="affiliazioni-box" id="affiliazioni" style="display:none;">
-        <h2>🏠 Strumenti per il tuo mutuo</h2>
-        <div class="affiliazioni-box-grid">
-          <a href="https://www.amazon.it/dp/B0D378NHG4?tag=calcolapro-21" class="aff-box-item" target="_blank" rel="noopener sponsored">
-            <div class="aff-label">📚 Libro consigliato</div>
-            <div class="aff-title">La Finanza Chiara e Semplice — Mutui, investimenti e risparmio</div>
-          </a>
-          <a href="https://www.amazon.it/dp/8850336675?tag=calcolapro-21" class="aff-box-item" target="_blank" rel="noopener sponsored">
-            <div class="aff-label">📚 Finanza personale</div>
-            <div class="aff-title">Ti Insegno Come Diventare Ricco — Ramit Sethi</div>
-          </a>
-        </div>
-      </div>
       <div class="cross-links" id="crossLinks" style="display:none;">
         <h3>🔗 Potrebbe interessarti anche</h3>
         <div class="cross-links-grid">
@@ -622,18 +598,11 @@
       document.getElementById('ltvOut').textContent=ltv===null?'—':ltv+'%';
       const res=document.getElementById('result');
       res.style.display='block';
-      document.getElementById('affiliazioni').style.display='block';
       document.getElementById('crossLinks').style.display='block';
       res.scrollIntoView({behavior:'smooth',block:'nearest'});
     }
   </script>
 
-  <!-- Amazon sticky banner -->
-  <div class="amz-sticky" id="amzSticky">
-    <span class="amz-sticky-text">📦 <strong>Amazon Prime</strong> — Spedizione gratuita e illimitata su milioni di prodotti</span>
-    <a href="https://www.amazon.it/amazonprime?tag=calcolapro-21" class="amz-sticky-btn" target="_blank" rel="noopener sponsored">Prova gratis 30 giorni →</a>
-    <button class="amz-sticky-close" id="amzClose" aria-label="Chiudi">×</button>
-  </div>
     <script src="js/ui-common.js" defer></script><script src="js/cookie-consent.js" defer></script>
   <script src="js/analytics-events.js" defer></script>
   <script src="js/navbar.js" defer></script>

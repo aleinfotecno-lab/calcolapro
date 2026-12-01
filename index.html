@@ -881,32 +881,6 @@
       </div>
     </div>
 
-    <!-- LIBRI CONSIGLIATI -->
-    <div class="books-section">
-      <div class="books-header">
-        <h3>📚 Libri consigliati</h3>
-        <p>Selezionati per approfondire finanza personale e lavoro autonomo.</p>
-      </div>
-      <div class="books-grid">
-        <a href="https://www.amazon.it/dp/8850336675?tag=calcolapro-21" target="_blank" rel="noopener sponsored" class="book-card">
-          <div class="book-chip">📚 Bestseller</div>
-          <div class="book-title">Ti Insegno Come Diventare Ricco — Ramit Sethi</div>
-        </a>
-        <a href="https://www.amazon.it/dp/B0D378NHG4?tag=calcolapro-21" target="_blank" rel="noopener sponsored" class="book-card">
-          <div class="book-chip">📚 Finanza base</div>
-          <div class="book-title">La Finanza Chiara e Semplice — Ginevra Zucconi</div>
-        </a>
-        <a href="https://www.amazon.it/dp/B0GZ8538VK?tag=calcolapro-21" target="_blank" rel="noopener sponsored" class="book-card">
-          <div class="book-chip">📚 Risparmio</div>
-          <div class="book-title">Risparmiare Soldi con 1500€/mese — Luca Ferri</div>
-        </a>
-        <a href="https://www.amazon.it/dp/154888877X?tag=calcolapro-21" target="_blank" rel="noopener sponsored" class="book-card">
-          <div class="book-chip">📚 Partita IVA</div>
-          <div class="book-title">Partita IVA Semplice — Giampiero Teresi</div>
-        </a>
-      </div>
-    </div>
-
     <!-- FAQ -->
     <div class="faq-section-home">
       <h2>Domande frequenti</h2>
@@ -1011,13 +985,6 @@
     </div>
   </footer>
 
-  <!-- Amazon sticky -->
-  <div class="amz-sticky" id="amzSticky" style="display:none">
-    <span class="amz-sticky-text">📦 <strong>Prime: spedizione gratis</strong></span>
-    <a href="https://www.amazon.it/amazonprime?tag=calcolapro-21" class="amz-sticky-btn" target="_blank" rel="noopener sponsored">Prova gratis 30 giorni →</a>
-    <button class="amz-sticky-close" id="amzClose" aria-label="Chiudi">×</button>
-  </div>
-
   <script>
     // Anno footer
     var fy = document.querySelector('.footer-year');
@@ -1042,16 +1009,6 @@
       });
     })();
 
-    // Amazon sticky — appare dopo 30s, non riappare dopo chiusura
-    (function() {
-      var sticky = document.getElementById('amzSticky');
-      if (localStorage.getItem('amzClosed')) { return; }
-      setTimeout(function() { sticky.style.display = 'flex'; }, 30000);
-      document.getElementById('amzClose').onclick = function() {
-        sticky.style.display = 'none';
-        localStorage.setItem('amzClosed', '1');
-      };
-    })();
 
     // ── RICERCA (indice statico: le card per categoria vivono nelle pagine hub) ──
     var TOOLS = [

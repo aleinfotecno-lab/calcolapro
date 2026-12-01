@@ -317,19 +317,6 @@
       </div>
 
 
-      <div class="aff-box" id="affiliazioni" style="display:none;">
-        <h2>📋 Strumenti per la tua Partita IVA</h2>
-        <div class="aff-grid">
-          <a href="https://www.amazon.it/dp/154888877X?tag=calcolapro-21" class="aff-item" target="_blank" rel="noopener sponsored">
-            <div class="aff-label">📚 Libro consigliato</div>
-            <div class="aff-title">Partita IVA Semplice — Apri P.IVA e risparmia sulle tasse</div>
-          </a>
-          <a href="https://www.amazon.it/dp/B0D378NHG4?tag=calcolapro-21" class="aff-item" target="_blank" rel="noopener sponsored">
-            <div class="aff-label">📚 Finanza personale</div>
-            <div class="aff-title">La Finanza Chiara e Semplice — Guida pratica al denaro</div>
-          </a>
-        </div>
-      </div>
     </div>
 
     <div class="cross-links" id="crossLinks">
@@ -573,18 +560,11 @@
       document.getElementById('verdictOut').textContent = verdict;
       const res = document.getElementById('result');
       res.style.display = 'block';
-      document.getElementById('affiliazioni').style.display = 'block';
       const cl = document.getElementById('crossLinks'); if (cl) cl.style.display = 'block';
       res.scrollIntoView({behavior:'smooth', block:'nearest'});
     }
   </script>
 
-  <!-- Amazon sticky banner -->
-  <div class="amz-sticky" id="amzSticky">
-    <span class="amz-sticky-text">📦 <strong>Amazon Prime</strong> — Spedizione gratuita e illimitata su milioni di prodotti</span>
-    <a href="https://www.amazon.it/amazonprime?tag=calcolapro-21" class="amz-sticky-btn" target="_blank" rel="noopener sponsored">Prova gratis 30 giorni →</a>
-    <button class="amz-sticky-close" id="amzClose" aria-label="Chiudi">×</button>
-  </div>
     <script src="js/ui-common.js" defer></script><script src="js/cookie-consent.js" defer></script>
   <script src="js/analytics-events.js" defer></script>
   <script src="js/navbar.js" defer></script>

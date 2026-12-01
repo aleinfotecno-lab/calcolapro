@@ -243,7 +243,6 @@
       <li><strong>Google AdSense</strong> — pubblicità contestuale (solo dopo consenso marketing). Privacy policy: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">policies.google.com/technologies/ads</a></li>
       <li><strong>Google Fonts</strong> — caricamento font tipografici (Familjen Grotesk e Courier Prime). Caricato dopo qualsiasi scelta di consenso. Privacy policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
       <li><strong>FormSubmit.co</strong> — inoltro dei messaggi inviati tramite il modulo di contatto (contatti.html). I dati (nome, email, testo del messaggio) vengono trasmessi a FormSubmit per l'inoltro all'indirizzo email del titolare. Privacy policy: <a href="https://formsubmit.co/privacy.pdf" target="_blank" rel="noopener">formsubmit.co/privacy.pdf</a></li>
-      <li><strong>Amazon Associates</strong> — programma affiliazione. Privacy policy: <a href="https://www.amazon.it/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ" target="_blank" rel="noopener">Amazon Privacy</a></li>
       <li><strong>GitHub Pages</strong> — hosting del sito. Privacy policy: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement</a></li>
     </ul>
 
@@ -251,7 +250,7 @@
     <p>I dati tecnici anonimi raccolti tramite Google Analytics sono conservati per un massimo di 26 mesi, dopo i quali vengono automaticamente eliminati. Non vengono conservati dati personali identificabili.</p>
 
     <h2>8. Trasferimento dei dati verso paesi terzi</h2>
-    <p>Alcuni servizi di terze parti (Google, Amazon) comportano il trasferimento di dati verso gli Stati Uniti. Tali trasferimenti avvengono nel rispetto delle garanzie previste dal GDPR, attraverso l'utilizzo delle Clausole Contrattuali Standard approvate dalla Commissione Europea.</p>
+    <p>Alcuni servizi di terze parti (Google, GitHub) comportano il trasferimento di dati verso gli Stati Uniti. Tali trasferimenti avvengono nel rispetto delle garanzie previste dal GDPR, attraverso l'utilizzo delle Clausole Contrattuali Standard approvate dalla Commissione Europea.</p>
 
     <h2>9. Diritti dell'utente</h2>
     <p>Ai sensi del GDPR (artt. 15-22), l'utente ha diritto di:</p>
@@ -276,12 +275,6 @@
     <p>Per qualsiasi domanda relativa alla presente Privacy Policy o per esercitare i propri diritti, contattaci tramite la <a href="contatti.html">pagina contatti</a> o all'indirizzo email: <a href="mailto:calcolapro@gmail.com">calcolapro@gmail.com</a>.</p>
   </div>
 </main>
-
-<div class="amz-sticky" id="amzSticky" style="display:none">
-  <span class="amz-sticky-text">📦 <strong>Prime: spedizione gratis</strong></span>
-  <a href="https://www.amazon.it/amazonprime?tag=calcolapro-21" class="amz-sticky-btn" target="_blank" rel="noopener sponsored">Prova gratis 30 giorni →</a>
-  <button class="amz-sticky-close" id="amzClose" aria-label="Chiudi">×</button>
-</div>
 
 <footer class="footer" role="contentinfo">
   <div class="footer-grid">
@@ -335,19 +328,7 @@
   if (navToggle) navToggle.addEventListener('click', () => { const o = navLinks.classList.toggle('open'); navToggle.setAttribute('aria-expanded', o); });
   document.querySelectorAll('.footer-year').forEach(el => el.textContent = new Date().getFullYear());
 </script>
-    <script>
-    (function() {
-      var sticky = document.getElementById('amzSticky');
-      var btn = document.getElementById('amzClose');
-      if (!sticky || !btn) return;
-      if (localStorage.getItem('amzClosed')) { return; }
-      setTimeout(function() { sticky.style.display = 'flex'; }, 30000);
-      btn.onclick = function() {
-        sticky.style.display = 'none';
-        localStorage.setItem('amzClosed', '1');
-      };
-    })();
-  </script><script src="js/cookie-consent.js" defer></script>
+    <script src="js/cookie-consent.js" defer></script>
   <script src="js/analytics-events.js" defer></script>
   <script src="js/navbar.js" defer></script>
 </body>
