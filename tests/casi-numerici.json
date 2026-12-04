@@ -689,6 +689,56 @@
     },
 
     {
+      "file": "/calcolo-tredicesima-netta.html",
+      "caso": "Anno intero, primo scaglione: 23% senza detrazioni",
+      "norma": "Legge 199/2025: 23% fino a 28.000. INPS 2.000 x 9,19% = 183,80; imponibile ordinario 24.000 x 90,81% = 21.794,40, con la tredicesima resta sotto 28.000: 1.816,20 x 23% = 417,73; netto 2.000 - 183,80 - 417,73 = 1.398,47",
+      "campi": { "stipendioLordo": 2000, "mesiLavorati": "12", "quattordicesima": "no", "addRegionale": 1.73, "addComunale": 0.5 },
+      "attesi": { "lordoOut": 2000, "inpsOut": 183.8, "irpefOut": 417.73, "priceOut": 1398.47, "addOut": 40.5 }
+    },
+    {
+      "file": "/calcolo-tredicesima-netta.html",
+      "caso": "La tredicesima scavalca i 28.000 euro: una parte al 33%",
+      "norma": "Legge 199/2025: secondo scaglione al 33% (era 35%). Con la quattordicesima il reddito ordinario e' 2.300 x 13 = 29.900, imponibile 27.152,19; della tredicesima imponibile 2.088,63, 847,81 al 23% = 195,00 e 1.240,82 al 33% = 409,47: IRPEF 604,47, netto 1.484,16",
+      "campi": { "stipendioLordo": 2300, "mesiLavorati": "12", "quattordicesima": "si", "addRegionale": 1.73, "addComunale": 0.5 },
+      "attesi": { "inpsOut": 211.37, "irpefOut": 604.47, "priceOut": 1484.16 }
+    },
+    {
+      "file": "/calcolo-tredicesima-netta.html",
+      "caso": "Sei mesi lavorati: la tredicesima matura per dodicesimi",
+      "norma": "2.000 x 6 / 12 = 1.000 lordi; INPS 91,90; 908,10 x 23% = 208,86; netto 699,24",
+      "campi": { "stipendioLordo": 2000, "mesiLavorati": "6", "quattordicesima": "no", "addRegionale": 1.73, "addComunale": 0.5 },
+      "attesi": { "lordoOut": 1000, "inpsOut": 91.9, "priceOut": 699.24 }
+    },
+    {
+      "file": "/calcolo-tredicesima-netta.html",
+      "caso": "Otto mesi: il rateo non e' un numero tondo",
+      "norma": "2.000 x 8 / 12 = 1.333,33 lordi; INPS 9,19% = 122,53; 1.210,80 x 23% = 278,48; netto 932,32",
+      "campi": { "stipendioLordo": 2000, "mesiLavorati": "8", "quattordicesima": "no", "addRegionale": 1.73, "addComunale": 0.5 },
+      "attesi": { "lordoOut": 1333.33, "inpsOut": 122.53, "priceOut": 932.32 }
+    },
+    {
+      "file": "/calcolo-tredicesima-netta.html",
+      "caso": "Controprova sotto la prima fascia INPS: niente 1% in piu'",
+      "norma": "Art. 3-ter D.L. 384/1992, soglia 2026 56.224 (circolare INPS 6/2026). 4.000 x 13 + 4.000 = 56.000, sotto soglia: INPS solo 9,19% = 367,60. IRPEF: 2.778,80 al 33% e 853,60 al 43% = 1.284,05; netto 2.348,35",
+      "campi": { "stipendioLordo": 4000, "mesiLavorati": "12", "quattordicesima": "si", "addRegionale": 1.73, "addComunale": 0.5 },
+      "attesi": { "inpsOut": 367.6, "irpefOut": 1284.05, "priceOut": 2348.35 }
+    },
+    {
+      "file": "/calcolo-tredicesima-netta.html",
+      "caso": "Appena sopra la prima fascia INPS: 1% solo sulla parte oltre 56.224",
+      "norma": "Art. 3-ter D.L. 384/1992. 4.100 x 13 + 4.100 = 57.400: 1.176 oltre soglia. INPS 4.100 x 9,19% + 1.176 x 1% = 376,79 + 11,76 = 388,55. IRPEF: 1.598,27 al 33% e 2.113,18 al 43% = 1.436,10; netto 2.275,35",
+      "campi": { "stipendioLordo": 4100, "mesiLavorati": "12", "quattordicesima": "si", "addRegionale": 1.73, "addComunale": 0.5 },
+      "attesi": { "inpsOut": 388.55, "irpefOut": 1436.1, "priceOut": 2275.35 }
+    },
+    {
+      "file": "/calcolo-tredicesima-netta.html",
+      "caso": "Le addizionali non si tolgono dalla tredicesima di dicembre",
+      "norma": "D.Lgs. 446/1997 e D.Lgs. 360/1998: le addizionali si trattengono a rate dopo il conguaglio, nell'anno successivo. Con 3,33% + 0,80% pesano 75,01 ma il netto resta 1.398,47 come con le aliquote del primo caso",
+      "campi": { "stipendioLordo": 2000, "mesiLavorati": "12", "quattordicesima": "no", "addRegionale": 3.33, "addComunale": 0.8 },
+      "attesi": { "addOut": 75.01, "priceOut": 1398.47 }
+    },
+
+    {
       "file": "/divisione-conto.html",
       "caso": "Il centesimo che non tornava viene assegnato",
       "norma": "100 euro fra tre persone: 33,33 a testa fanno 99,99. Il resto di un centesimo va a qualcuno, e la pagina deve dirlo",

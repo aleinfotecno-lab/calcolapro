@@ -22,6 +22,7 @@ const allPages = [
   '/calcolo-eta.html', '/calcolo-tfr-liquidazione.html',
   '/calcolo-buoni-fruttiferi-postali.html',
   '/calcolo-quattordicesima-netta.html',
+  '/calcolo-tredicesima-netta.html',
   '/calcolo-assegno-unico.html',
   '/calcolo-cassa-integrazione.html',
   // Hub categoria
