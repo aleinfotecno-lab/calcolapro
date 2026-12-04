@@ -4,7 +4,7 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Calcolo Quattordicesima Netta 2026 | Busta Paga e Tassazione</title>
-  <meta name="description" content="Calcola la quattordicesima netta 2026: dal lordo maturato al netto in busta paga, con contributi INPS, IRPEF sugli scaglioni e addizionali."/>
+  <meta name="description" content="Calcola la quattordicesima netta 2026: dal lordo maturato al netto in busta paga, con contributi INPS e IRPEF sugli scaglioni 2026, e le addizionali che paghi l'anno dopo."/>
   <meta name="keywords" content="calcolo quattordicesima netta, quattordicesima 2026, chi ha diritto quattordicesima, tassazione quattordicesima, quattordicesima busta paga, differenza tredicesima quattordicesima"/>
   <link rel="canonical" href="https://calcolapro.it/calcolo-quattordicesima-netta.html"/>
   <meta property="og:title" content="Calcolo Quattordicesima Netta 2026 | Busta Paga e Tassazione"/>
@@ -50,7 +50,7 @@
       "name": "Alessandro Signorile",
       "url": "https://calcolapro.it/about.html"
     },
-    "dateModified": "2026-08-29"
+    "dateModified": "2026-12-04"
   }
   </script>
   <script type="application/ld+json">
@@ -187,7 +187,7 @@
       <p class="page-subtitle">Inserisci la tua retribuzione lorda e scopri quanto ti arriva davvero in busta paga: contributi INPS, IRPEF a scaglioni e netto stimato della quattordicesima.</p>
       <div class="article-meta">
         <span>✍️ Autore: <a href="about.html">Alessandro Signorile</a></span>
-        <span>📅 Aggiornato il 29/08/2026</span>
+        <span>📅 Aggiornato il 04/12/2026</span>
       </div>
     </div>
   </div>
@@ -248,7 +248,7 @@
           <input type="number" id="addRegionale" value="1.73" min="0" max="4" step="0.01" aria-describedby="area-help"/>
           <label for="addComunale" style="display:block;margin-top:12px;">Addizionale comunale (%)</label>
           <input type="number" id="addComunale" value="0.50" min="0" max="1" step="0.01" aria-describedby="area-help"/>
-          <p class="hint" id="area-help">Sono <strong>due tributi distinti</strong> e si sommano. I valori proposti sono ipotesi di comodo, non i tuoi: cambiali con quelli che ti riguardano. L'<strong>addizionale regionale</strong> parte dall'aliquota base dell'<strong>1,23%</strong> e arriva al <strong>3,33%</strong> nelle regioni in piano di rientro sanitario — <strong>Campania, Calabria, Molise, Abruzzo e Lazio</strong>: non è vero, come si legge spesso, che al Sud siano più basse. L'<strong>addizionale comunale</strong> va da <strong>0%</strong> a <strong>0,80%</strong> (0,90% solo a Roma) e la decide il tuo Comune. Le aliquote ufficiali si cercano sul sito del <a href="https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/sceltaregione.htm" target="_blank" rel="noopener">Dipartimento delle Finanze</a>.</p>
+          <p class="hint" id="area-help">Le addizionali non si tolgono dalla quattordicesima di luglio: il datore di lavoro le trattiene a rate nelle buste paga dell'anno dopo, e il calcolatore le mostra a parte. Sono <strong>due tributi distinti</strong> e si sommano. I valori proposti sono ipotesi di comodo, non i tuoi: cambiali con quelli che ti riguardano. L'<strong>addizionale regionale</strong> parte dall'aliquota base dell'<strong>1,23%</strong> e arriva al <strong>3,33%</strong> nelle regioni in piano di rientro sanitario — <strong>Campania, Calabria, Molise, Abruzzo e Lazio</strong>: non è vero, come si legge spesso, che al Sud siano più basse. L'<strong>addizionale comunale</strong> va da <strong>0%</strong> a <strong>0,80%</strong> (0,90% solo a Roma) e la decide il tuo Comune. Le aliquote ufficiali si cercano sul sito del <a href="https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/addregirpef/sceltaregione.htm" target="_blank" rel="noopener">Dipartimento delle Finanze</a>.</p>
         </div>
       </div>
 
@@ -260,8 +260,8 @@
       <div id="result" class="col-full animate-fade-up" style="display:none;" aria-live="polite" aria-atomic="true" role="region" aria-label="Risultati del calcolo quattordicesima">
         <div class="result-card tape"
              data-norma-titolo="Base di calcolo"
-             data-norma="La quattordicesima matura in dodicesimi e si somma alla retribuzione ordinaria, quindi e’ la prima a superare la prima fascia di retribuzione pensionabile: sulla quota eccedente grava l’1% aggiuntivo dell’art. 3-ter del D.L. 384/1992 (soglia 2026: 56.224 euro, circolare INPS 6 del 30 gennaio 2026). Addizionale regionale ex D.Lgs. 68/2011 e comunale ex D.Lgs. 360/1998."
-             data-split="inpsOut:contributi, irpefOut:IRPEF, addOut:addizionali, priceOut:netto in busta">
+             data-norma="La quattordicesima matura in dodicesimi e si somma alla retribuzione ordinaria, quindi e’ la prima a superare la prima fascia di retribuzione pensionabile: sulla quota eccedente grava l’1% aggiuntivo dell’art. 3-ter del D.L. 384/1992 (soglia 2026: 56.224 euro, circolare INPS 6 del 30 gennaio 2026). Addizionale regionale ex D.Lgs. 68/2011 e comunale ex D.Lgs. 360/1998, trattenute a rate l’anno dopo (D.Lgs. 446/1997 e D.Lgs. 360/1998): non riducono il netto di luglio."
+             data-split="inpsOut:contributi, irpefOut:IRPEF, priceOut:netto in busta">
           <div class="result-label">Quattordicesima netta stimata</div>
           <div class="result-value" id="priceOut">—</div>
           <div class="result-unit">euro (netto)</div>
@@ -269,7 +269,7 @@
             <div class="breakdown-item"><div class="breakdown-value" id="lordoOut">—</div><div class="breakdown-label">lordo maturato</div></div>
             <div class="breakdown-item"><div class="breakdown-value" id="inpsOut">—</div><div class="breakdown-label">INPS 9,19%</div></div>
             <div class="breakdown-item"><div class="breakdown-value" id="irpefOut">—</div><div class="breakdown-label">IRPEF</div></div>
-            <div class="breakdown-item"><div class="breakdown-value" id="addOut">—</div><div class="breakdown-label">addizionali</div></div>
+            <div class="breakdown-item"><div class="breakdown-value" id="addOut">—</div><div class="breakdown-label">addizionali, trattenute l'anno dopo</div></div>
           </div>
           <div id="alertBox" style="margin-top:16px;"></div>
                   <p class="result-disclaimer">ℹ️ Calcolo indicativo — non sostituisce la consulenza di un professionista qualificato.</p>
@@ -328,7 +328,7 @@
       <p>La formula standard è: <strong>retribuzione mensile lorda × mesi di servizio maturati nel periodo di riferimento ÷ 12</strong>. Chi ha lavorato l'intero anno di riferimento riceve una mensilità piena, pari allo stipendio lordo mensile; chi ha lavorato solo una parte dell'anno (nuova assunzione, contratto a termine, dimissioni) riceve un rateo proporzionale, maturato a condizione di almeno 15 giorni di servizio nel mese. Per il part-time, l'importo si riduce ulteriormente in base alla percentuale di orario contrattuale rispetto al full-time.</p>
 
       <h3>Come viene tassata la quattordicesima</h3>
-      <p>Il meccanismo di tassazione è identico a quello della tredicesima: sull'importo lordo si applicano prima i <strong>contributi INPS al 9,19%</strong>, poi l'<strong>IRPEF</strong> calcolata per scaglioni in base a dove si colloca la mensilità nel reddito annuo complessivo del lavoratore (nel 2026: 23% fino a 28.000 €, 33% da 28.001 a 50.000 €, 43% oltre 50.000 €). La differenza sostanziale rispetto a una mensilità ordinaria è che sulla quattordicesima <strong>non si applicano le <a href="calcolo-detrazioni-730.html">detrazioni da lavoro dipendente</a></strong>, che normalmente riducono l'imposta netta dovuta. Questo è il motivo per cui il netto della quattordicesima risulta quasi sempre proporzionalmente inferiore a quello di un mese di stipendio normale, anche a parità di importo lordo. Alle imposte si sommano infine l'addizionale regionale e quella comunale, che sono due tributi distinti e si sommano fra loro. La regionale parte da un'aliquota base dell'1,23% e sale fino al 3,33% nelle regioni in piano di rientro sanitario, fra cui Campania, Calabria, Molise, Abruzzo e Lazio: al contrario di quanto si sente ripetere, al Sud non sono affatto più basse. La comunale la decide il singolo Comune e arriva allo 0,80%. Se vuoi vedere quanto pesa la sola componente regionale a parità di lordo, il confronto è nella tabella del <a href="stipendio-netto-per-regione.html">netto per regione su 30.000 €</a>, con le regole derogatorie di Trento, Bolzano, Friuli, Valle d'Aosta, Umbria e Lazio.</p>
+      <p>Il meccanismo di tassazione è identico a quello della tredicesima: sull'importo lordo si applicano prima i <strong>contributi INPS al 9,19%</strong>, poi l'<strong>IRPEF</strong> calcolata per scaglioni in base a dove si colloca la mensilità nel reddito annuo complessivo del lavoratore (nel 2026: 23% fino a 28.000 €, 33% da 28.001 a 50.000 €, 43% oltre 50.000 €). La differenza sostanziale rispetto a una mensilità ordinaria è che sulla quattordicesima <strong>non si applicano le <a href="calcolo-detrazioni-730.html">detrazioni da lavoro dipendente</a></strong>, che normalmente riducono l'imposta netta dovuta. Questo è il motivo per cui il netto della quattordicesima risulta quasi sempre proporzionalmente inferiore a quello di un mese di stipendio normale, anche a parità di importo lordo. Ci sono poi l'addizionale regionale e quella comunale, due tributi distinti che si sommano fra loro. Si pagano sul reddito dell'intero anno, quattordicesima compresa, ma non vengono tolte dalla quattordicesima di luglio: il datore di lavoro le trattiene a rate nelle buste paga dell'anno successivo, dopo il conguaglio. La regionale parte da un'aliquota base dell'1,23% e sale fino al 3,33% nelle regioni in piano di rientro sanitario, fra cui Campania, Calabria, Molise, Abruzzo e Lazio: al contrario di quanto si sente ripetere, al Sud non sono affatto più basse. La comunale la decide il singolo Comune e arriva allo 0,80%. Se vuoi vedere quanto pesa la sola componente regionale a parità di lordo, il confronto è nella tabella del <a href="stipendio-netto-per-regione.html">netto per regione su 30.000 €</a>, con le regole derogatorie di Trento, Bolzano, Friuli, Valle d'Aosta, Umbria e Lazio.</p>
 
       <h3>Quattordicesima pensionati INPS: un istituto diverso</h3>
       <p>Chi cerca "quattordicesima" spesso trova risultati riferiti anche ai pensionati: si tratta però di una misura INPS completamente distinta da quella dei lavoratori dipendenti, senza alcun collegamento con i CCNL. Riguarda chi ha <strong>almeno 64 anni compiuti</strong> entro il 31 dicembre e un reddito personale (non del nucleo familiare) entro soglie di legge: nel 2026, fino a <strong>11.931,08 €</strong> per l'importo pieno o fino a <strong>15.908,10 €</strong> per l'importo ridotto (con una clausola di salvaguardia per chi supera di poco la soglia). Gli importi vanno da <strong>336 a 655 €</strong> in base agli anni di contribuzione versati e alla fascia di reddito, e vengono accreditati automaticamente con la pensione di luglio, senza necessità di presentare domanda.</p>
@@ -528,7 +528,9 @@
 
       const addizionali14 = imponibile14 * (aliqReg + aliqCom) / 100;
 
-      const netto14 = lordo14 - inps14 - irpef14 - addizionali14;
+      // Le addizionali non si trattengono sulla quattordicesima: il sostituto d'imposta le
+      // trattiene a rate nell'anno successivo (D.Lgs. 446/1997, D.Lgs. 360/1998).
+      const netto14 = lordo14 - inps14 - irpef14;
 
       document.getElementById('priceOut').textContent = fmt(netto14);
       document.getElementById('lordoOut').textContent = fmt(lordo14);
@@ -538,7 +540,7 @@
 
       const alertEl = document.getElementById('alertBox');
       alertEl.className = 'alert alert-info';
-      alertEl.innerHTML = 'ℹ️ Stima basata sulle aliquote IRPEF 2026 e sui contributi INPS 9,19%, senza le detrazioni da lavoro dipendente (non applicabili alle mensilità aggiuntive). Il calcolo effettivo in busta paga può variare in base al CCNL applicato.';
+      alertEl.innerHTML = 'ℹ️ Stima basata sulle aliquote IRPEF 2026 e sui contributi INPS 9,19%, senza le detrazioni da lavoro dipendente (non applicabili alle mensilità aggiuntive). Il calcolo effettivo in busta paga può variare in base al CCNL applicato. Le addizionali (' + fmt(addizionali14) + ') non si tolgono a luglio: le trattiene il datore di lavoro a rate l’anno dopo.';
 
       document.getElementById('result').style.display = 'block';
       const cl = document.getElementById('crossLinks'); if (cl) cl.style.display = 'block';

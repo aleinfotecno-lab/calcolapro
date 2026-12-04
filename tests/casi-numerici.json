@@ -662,30 +662,30 @@
     {
       "file": "/calcolo-quattordicesima-netta.html",
       "caso": "Addizionale regionale e comunale sono due tributi e si sommano",
-      "norma": "D.Lgs. 68/2011 e D.Lgs. 360/1998. Con 1,73% + 0,50% sull'imponibile di 1.816,20 le addizionali sono 40,50, non 31,42 come con l'1,73% preso per il totale",
+      "norma": "D.Lgs. 68/2011 e D.Lgs. 360/1998. Con 1,73% + 0,50% sull'imponibile di 1.816,20 le addizionali sono 40,50, non 31,42 come con l'1,73% preso per il totale. Si trattengono a rate l'anno dopo (D.Lgs. 446/1997, D.Lgs. 360/1998), quindi il netto di luglio e' 2.000 - 183,80 - 417,73 = 1.398,47 (fino al 4/12/2026 il sito toglieva anche le addizionali: 1.357,97)",
       "campi": { "stipendioLordo": 2000, "lordo14": 2000, "mesiMaturati": "12", "addRegionale": 1.73, "addComunale": 0.50 },
-      "attesi": { "priceOut": 1357.97, "addOut": 40.50, "inpsOut": 183.80 }
+      "attesi": { "priceOut": 1398.47, "addOut": 40.50, "inpsOut": 183.80 }
     },
     {
       "file": "/calcolo-quattordicesima-netta.html",
       "caso": "Regione in piano di rientro: 3,33% e non l'1,23% che il sito attribuiva al Sud",
-      "norma": "D.Lgs. 68/2011: aliquota base 1,23% maggiorabile fino al 3,33%, applicata al massimo da Campania, Calabria, Molise, Abruzzo e Lazio",
+      "norma": "D.Lgs. 68/2011: aliquota base 1,23% maggiorabile fino al 3,33%, applicata al massimo da Campania, Calabria, Molise, Abruzzo e Lazio. Controprova: le addizionali si trattengono l'anno dopo (D.Lgs. 446/1997, D.Lgs. 360/1998), quindi con aliquote piu' alte cambia l'importo delle addizionali ma il netto di luglio resta 1.398,47",
       "campi": { "stipendioLordo": 2000, "lordo14": 2000, "mesiMaturati": "12", "addRegionale": 3.33, "addComunale": 0.80 },
-      "attesi": { "addOut": 75.01, "priceOut": 1323.46 }
+      "attesi": { "addOut": 75.01, "priceOut": 1398.47 }
     },
     {
       "file": "/calcolo-quattordicesima-netta.html",
       "caso": "Sopra la prima fascia scatta l'aliquota aggiuntiva dell'1%",
-      "norma": "Art. 3-ter D.L. 384/1992: 1% sulla quota oltre 56.224 euro annui (circolare INPS 6/2026). 4.700 x 10,19% = 478,93",
+      "norma": "Art. 3-ter D.L. 384/1992: 1% sulla quota oltre 56.224 euro annui (circolare INPS 6/2026). 4.700 x 10,19% = 478,93. Imponibile ordinario 61.100 x 90,81% oltre 50.000: 4.221,07 al 43% = 1.815,06; netto 2.406,01 (addizionali trattenute l'anno dopo)",
       "campi": { "stipendioLordo": 4700, "lordo14": 4700, "mesiMaturati": "12", "addRegionale": 1.73, "addComunale": 0.50 },
-      "attesi": { "inpsOut": 478.93, "priceOut": 2311.88 }
+      "attesi": { "inpsOut": 478.93, "irpefOut": 1815.06, "priceOut": 2406.01 }
     },
     {
       "file": "/calcolo-quattordicesima-netta.html",
       "caso": "Sei mesi maturati: tutto proporzionale, nessuna soglia toccata",
-      "norma": "Controprova: la quattordicesima matura per dodicesimi e sotto la prima fascia l'1% non si applica",
+      "norma": "Controprova: la quattordicesima matura per dodicesimi e sotto la prima fascia l'1% non si applica. 1.000 - 91,90 - 908,10 x 23% = 699,24",
       "campi": { "stipendioLordo": 2000, "lordo14": 2000, "mesiMaturati": "6", "addRegionale": 1.73, "addComunale": 0.50 },
-      "attesi": { "priceOut": 678.99, "inpsOut": 91.90 }
+      "attesi": { "priceOut": 699.24, "inpsOut": 91.90 }
     },
 
     {
@@ -2562,9 +2562,9 @@
     {
       "file": "/calcolo-quattordicesima-netta.html",
       "caso": "Quattro mesi maturati: nessuna soglia toccata, tutto proporzionale",
-      "norma": "Quattordicesima maturata per 4/12 = 666,67 lordi. Contributi 9,19% (61,27), nessuna aliquota aggiuntiva perche' 26.667 resta sotto la prima fascia di 56.224 (circ. INPS 6/2026). IRPEF marginale al 23% su 605,40 e addizionali 2,23%",
+      "norma": "Quattordicesima maturata per 4/12 = 666,67 lordi. Contributi 9,19% (61,27), nessuna aliquota aggiuntiva perche' 26.667 resta sotto la prima fascia di 56.224 (circ. INPS 6/2026). IRPEF marginale al 23% su 605,40 = 139,24; netto 666,67 - 61,27 - 139,24 = 466,16. Le addizionali (2,23% = 13,50) si trattengono l'anno dopo (D.Lgs. 446/1997, D.Lgs. 360/1998): fino al 4/12/2026 il sito le toglieva dal netto (452,66)",
       "campi": { "stipendioLordo": 2000, "lordo14": 2000, "mesiMaturati": "4", "addRegionale": 1.73, "addComunale": 0.5 },
-      "attesi": { "lordoOut": 666.67, "inpsOut": 61.27, "irpefOut": 139.24, "addOut": 13.50, "priceOut": 452.66 }
+      "attesi": { "lordoOut": 666.67, "inpsOut": 61.27, "irpefOut": 139.24, "addOut": 13.50, "priceOut": 466.16 }
     },
     {
       "file": "/calcolo-quattordicesima-netta.html",
