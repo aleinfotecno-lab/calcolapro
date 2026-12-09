@@ -88,7 +88,7 @@
         "name": "Quando si paga l'IMU nel 2026?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "L'IMU si versa in due rate tramite modello F24: l'acconto entro il 16 giugno 2026 (pari al 50% dell'imposta calcolata con le aliquote dell'anno precedente) e il saldo entro il 16 dicembre 2026 (conguaglio con le aliquote 2026 definitivamente approvate dal Comune). Il codice tributo F24 per la seconda casa è il 3912; per i terreni agricoli il 3914."
+          "text": "L'IMU si versa in due rate tramite modello F24: l'acconto entro il 16 giugno 2026 (pari al 50% dell'imposta calcolata con le aliquote dell'anno precedente) e il saldo entro il 16 dicembre 2026 (conguaglio con le aliquote 2026 definitivamente approvate dal Comune). Il codice tributo F24 per la seconda casa (altri fabbricati) è il 3918; il 3912 vale per l'abitazione principale di lusso (A/1, A/8, A/9), il 3914 per i terreni agricoli."
         }
       },
       {
@@ -441,7 +441,7 @@
         </div>
         <div class="faq-item">
           <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">Quando si paga l'IMU nel 2026?<span class="faq-arrow">▾</span></button>
-          <div class="faq-answer">L'IMU si versa in due rate tramite modello F24: l'acconto entro il <strong>16 giugno 2026</strong> (pari al 50% dell'imposta calcolata con le aliquote dell'anno precedente) e il saldo entro il <strong>16 dicembre 2026</strong> (conguaglio con le aliquote 2026 definitivamente approvate dal Comune). Il codice tributo F24 per la seconda casa è il 3912; per i terreni agricoli il 3914.</div>
+          <div class="faq-answer">L'IMU si versa in due rate tramite modello F24: l'acconto entro il <strong>16 giugno 2026</strong> (pari al 50% dell'imposta calcolata con le aliquote dell'anno precedente) e il saldo entro il <strong>16 dicembre 2026</strong> (conguaglio con le aliquote 2026 definitivamente approvate dal Comune). Il codice tributo F24 per la seconda casa (altri fabbricati) è il 3918; il 3912 vale per l'abitazione principale di lusso (A/1, A/8, A/9), il 3914 per i terreni agricoli.</div>
         </div>
         <div class="faq-item">
           <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">Dove trovo la rendita catastale del mio immobile?<span class="faq-arrow">▾</span></button>
@@ -634,7 +634,7 @@
         alertEl.innerHTML = 'ℹ️ <strong>Nota:</strong> L\'IMU non è dovuta se l\'importo annuo è inferiore a €12. Non dovrai effettuare alcun versamento.';
       } else {
         alertEl.className = 'alert alert-info';
-        alertEl.innerHTML = 'ℹ️ Paga l\'acconto di <strong>' + fmt(acconto) + '</strong> entro il <strong>16 giugno 2026</strong> e il saldo di <strong>' + fmt(saldo) + '</strong> entro il <strong>16 dicembre 2026</strong> tramite modello F24.';
+        alertEl.innerHTML = 'ℹ️ Acconto di <strong>' + fmt(acconto) + '</strong> entro il <strong>16 giugno</strong> e saldo di <strong>' + fmt(saldo) + '</strong> entro il <strong>16 dicembre</strong>, tramite modello F24.';
       }
 
       document.getElementById('result').style.display = 'block';
