@@ -134,6 +134,10 @@
     if(imponibile<=15000) detrLavoro=1955;
     else if(imponibile<=28000) detrLavoro=1910+1190*tronca4((28000-imponibile)/13000);
     else if(imponibile<=50000) detrLavoro=1910*tronca4((50000-imponibile)/22000);
+    // Art. 13 c.1.1 TUIR: la detrazione del comma 1 e' aumentata di 65 euro se il reddito
+    // complessivo e' superiore a 25.000 ma non a 35.000. Mancava: ogni netto in quella
+    // fascia risultava piu' basso di 65 euro l'anno.
+    if(imponibile>25000 && imponibile<=35000) detrLavoro+=65;
     // Art. 12 TUIR, detrazioni per carichi di famiglia. Testo vigente dal 20/12/2025,
     // letto su Normattiva. Il calcolo dava per buone due cose che la norma non dice:
     // che la detrazione per figli fosse un importo fisso - decresce col reddito fino ad

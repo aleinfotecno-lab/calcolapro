@@ -234,6 +234,13 @@
     },
     {
       "file": "/calcolo-costo-lavoro.html",
+      "caso": "Netto stimato nella fascia 25.000-35.000: la detrazione cresce di 65 euro",
+      "norma": "Art. 13 c.1 e 1.1 TUIR. RAL 2.300 x 13 = 29.900; INPS 9,19% = 2.747,81; imponibile 27.152,19; IRPEF 23% = 6.245,00; detrazione 1.910 + 1.190 x 0,0652 = 1.987,59 + 65 = 2.052,59; ulteriore detrazione L. 207/2024 1.000; IRPEF netta 3.192,41; addizionali 2,23% = 605,49; netto annuo 23.354,28, diviso 12 = 1.946,19",
+      "campi": { "stipendio": 2300, "mensilita": 13, "settore": "32.7", "contratto": "indeterminato", "inail": "1.0", "sgravioSud": false },
+      "attesi": { "nettoStimOut": 1946.19 }
+    },
+    {
+      "file": "/calcolo-costo-lavoro.html",
       "caso": "Anche qui l'1% sopra la prima fascia, e il netto resta allineato a lordonetto",
       "norma": "Stessa regola e stesso motore di lordonetto.html: RAL 78.000 da' 46.475,31 l'anno, cioe' 3.872,94 al mese",
       "campi": { "stipendio": 6000, "mensilita": 13, "settore": "32.7", "contratto": "indeterminato", "inail": "1.0", "sgravioSud": false },
@@ -275,9 +282,16 @@
     {
       "file": "/lordonetto.html",
       "caso": "RAL 30.000: taglio del cuneo con l'ulteriore detrazione da 1.000 euro",
-      "norma": "L. 207/2024 art. 1 c.4-9 per l'ulteriore detrazione di 1.000. Detrazione art. 13 TUIR sull'imponibile 27.243, lettera b): 1.910 + 1.190 x 0,0582 = 1.979,26",
+      "norma": "L. 207/2024 art. 1 c.4-9 per l'ulteriore detrazione di 1.000. Detrazione art. 13 TUIR sull'imponibile 27.243, lettera b): 1.910 + 1.190 x 0,0582 = 1.979,26. Agg. 10/12/2026: +65 euro di detrazione art. 13 c.1.1 TUIR (reddito tra 25.000 e 35.000), che il calcolo non applicava: il valore atteso era sbagliato dall origine (prima: { priceOut: 23349, irpefOut: 3894, inpsOut: 2757 })",
       "campi": { "importo": 30000, "tipo": "lordo", "mensilita": 13, "figli": 0, "addRegionale": 1.73, "addComunale": 0.50 },
-      "attesi": { "priceOut": 23349, "irpefOut": 3894, "inpsOut": 2757 }
+      "attesi": { "priceOut": 23414, "irpefOut": 3829, "inpsOut": 2757 }
+    },
+    {
+      "file": "/lordonetto.html",
+      "caso": "Controprova +65: con imponibile appena sotto 25.000 la maggiorazione non spetta",
+      "norma": "Art. 13 c.1.1 TUIR: +65 solo se il reddito supera 25.000. RAL 27.000: INPS 9,19% = 2.481,30; imponibile 24.518,70; IRPEF 23% = 5.639,30; detrazione lett. b) 1.910 + 1.190 x 0,2677 = 2.228,56 (niente +65); ulteriore detrazione L. 207/2024 1.000; IRPEF netta 2.410,74; addizionali 2,23% = 546,77; netto 27.000 - 2.481,30 - 2.957,51 = 21.561,19",
+      "campi": { "importo": 27000, "tipo": "lordo", "mensilita": 13, "figli": 0, "addRegionale": 1.73, "addComunale": 0.50 },
+      "attesi": { "priceOut": 21561 }
     },
     {
       "file": "/lordonetto.html",
@@ -296,9 +310,9 @@
     {
       "file": "/lordonetto.html",
       "caso": "Aliquota regionale minima di legge (1,23%)",
-      "norma": "Controprova: 1,23% e la aliquota BASE del D.Lgs. 68/2011, non quella del Sud. Su 27.243 di imponibile",
+      "norma": "Controprova: 1,23% e la aliquota BASE del D.Lgs. 68/2011, non quella del Sud. Su 27.243 di imponibile. Agg. 10/12/2026: +65 euro di detrazione art. 13 c.1.1 TUIR (reddito tra 25.000 e 35.000), che il calcolo non applicava: il valore atteso era sbagliato dall origine (prima: { priceOut: 23485 })",
       "campi": { "importo": 30000, "tipo": "lordo", "mensilita": 13, "figli": 0, "addRegionale": 1.23, "addComunale": 0.50 },
-      "attesi": { "priceOut": 23485 }
+      "attesi": { "priceOut": 23550 }
     },
     {
       "file": "/lordonetto.html",
@@ -450,6 +464,13 @@
       "norma": "Circolare INPS 8/2026. Base 3.000 oltre i 5.000: contributo 1.011,60, un terzo al lavoratore = 337,20",
       "campi": { "compenso": 8000, "altriRedditi": 0, "marcaBollo": 0, "aliquotaIRPEF": "23", "regimeINPS": "non-iscritto" },
       "attesi": { "ritenutaOut": 1600, "nettoImmOut": 6400, "nettoFinalOut": 5822.80 }
+    },
+    {
+      "file": "/calcolo-prestazione-occasionale.html",
+      "caso": "Confronto con la P.IVA forfettaria: niente riduzione del 35% in gestione separata",
+      "norma": "L. 190/2014 c.64 e c.77, Allegato 4; circ. INPS 8/2026. Compenso 8.000, coefficiente 78%: reddito 6.240; contributi 26,07% = 1.626,77; imponibile 4.613,23; imposta 5% = 230,66 -> netto 6.142,57; imposta 15% = 691,98 -> netto 5.681,25. Prima il sito applicava il 65% ai contributi e l'imposta sul reddito lordo di contributi (coefficiente 78,3%)",
+      "campi": { "compenso": 8000, "altriRedditi": 0, "marcaBollo": 0, "aliquotaIRPEF": "23", "regimeINPS": "non-iscritto" },
+      "attesi": { "nettoPIVA5Out": 6142.57, "nettoPIVA15Out": 5681.25 }
     },
     {
       "file": "/calcolo-prestazione-occasionale.html",
@@ -1255,30 +1276,30 @@
     {
       "file": "/lordonetto.html",
       "caso": "Campania dal menu regioni: scaglioni progressivi, non aliquota unica",
-      "norma": "Aliquote Campania 2026 (MEF) 1,73/2,96/3,20/3,33 applicate per scaglioni come prevede l Allegato C del 730/2026: su imponibile 27.243 l addizionale e 621,89 e il netto 23.092. Con l aliquota massima 3,33% applicata a tutto darebbe 22.806, cioe 286 euro in meno",
+      "norma": "Aliquote Campania 2026 (MEF) 1,73/2,96/3,20/3,33 applicate per scaglioni come prevede l Allegato C del 730/2026: su imponibile 27.243 l addizionale e 621,89 e il netto 23.092. Con l aliquota massima 3,33% applicata a tutto darebbe 22.806, cioe 286 euro in meno. Agg. 10/12/2026: +65 euro di detrazione art. 13 c.1.1 TUIR (reddito tra 25.000 e 35.000), che il calcolo non applicava: il valore atteso era sbagliato dall origine (prima: { priceOut: 23334 })",
       "campi": { "importo": 30000, "tipo": "lordo", "mensilita": 13, "figli": 0, "coniuge": 0, "regione": "campania", "addComunale": 0 },
-      "attesi": { "priceOut": 23334 }
+      "attesi": { "priceOut": 23399 }
     },
     {
       "file": "/lordonetto.html",
       "caso": "Trento: la deduzione di 30.000 azzera l addizionale regionale",
-      "norma": "Allegato C 730/2026 par. 19.24.3.1.10: con imponibile non superiore a 30.000 spetta una deduzione di 30.000, quindi base imponibile zero e addizionale zero. Netto 23.713",
+      "norma": "Allegato C 730/2026 par. 19.24.3.1.10: con imponibile non superiore a 30.000 spetta una deduzione di 30.000, quindi base imponibile zero e addizionale zero. Netto 23.713. Agg. 10/12/2026: +65 euro di detrazione art. 13 c.1.1 TUIR (reddito tra 25.000 e 35.000), che il calcolo non applicava: il valore atteso era sbagliato dall origine (prima: { priceOut: 23956 })",
       "campi": { "importo": 30000, "tipo": "lordo", "mensilita": 13, "figli": 0, "coniuge": 0, "regione": "trento", "addComunale": 0 },
-      "attesi": { "priceOut": 23956 }
+      "attesi": { "priceOut": 24021 }
     },
     {
       "file": "/lordonetto.html",
       "caso": "Friuli: aliquota unica sull intero imponibile, non per scaglioni",
-      "norma": "Allegato C 730/2026 par. 19.24.3.1.6: non vigendo il principio di progressivita per scaglioni, sopra 15.000 l aliquota 1,23% si applica sull intero importo. Su 27.243 fa 335,09 e il netto e 23.378",
+      "norma": "Allegato C 730/2026 par. 19.24.3.1.6: non vigendo il principio di progressivita per scaglioni, sopra 15.000 l aliquota 1,23% si applica sull intero importo. Su 27.243 fa 335,09 e il netto e 23.378. Agg. 10/12/2026: +65 euro di detrazione art. 13 c.1.1 TUIR (reddito tra 25.000 e 35.000), che il calcolo non applicava: il valore atteso era sbagliato dall origine (prima: { priceOut: 23621 })",
       "campi": { "importo": 30000, "tipo": "lordo", "mensilita": 13, "figli": 0, "coniuge": 0, "regione": "friuliveneziagiulia", "addComunale": 0 },
-      "attesi": { "priceOut": 23621 }
+      "attesi": { "priceOut": 23686 }
     },
     {
       "file": "/lordonetto.html",
       "caso": "Controprova: senza regione scelta vale ancora l aliquota digitata a mano",
-      "norma": "Il menu regioni non deve cambiare il comportamento storico: con regione vuota e aliquota 1,73% su imponibile 27.243 l addizionale e 471,30 e il netto resta 23.242",
+      "norma": "Il menu regioni non deve cambiare il comportamento storico: con regione vuota e aliquota 1,73% su imponibile 27.243 l addizionale e 471,30 e il netto resta 23.242. Agg. 10/12/2026: +65 euro di detrazione art. 13 c.1.1 TUIR (reddito tra 25.000 e 35.000), che il calcolo non applicava: il valore atteso era sbagliato dall origine (prima: { priceOut: 23485 })",
       "campi": { "importo": 30000, "tipo": "lordo", "mensilita": 13, "figli": 0, "coniuge": 0, "regione": "", "addRegionale": 1.73, "addComunale": 0 },
-      "attesi": { "priceOut": 23485 }
+      "attesi": { "priceOut": 23550 }
     },
     {
       "file": "/lordonetto.html",
@@ -1297,9 +1318,9 @@
     {
       "file": "/lordonetto.html",
       "caso": "Soglia dei 28.000: la lettera b) e la c) si saldano senza gradino",
-      "norma": "Art. 13 c.1 TUIR: imponibile 27.999,45 (RAL 30.833) sta nella lettera b) e da' 1.910,00; a 28.000,36 (RAL 30.834) passa alla c) e da' 1.909,81. Controprova che le due formule sono continue in 28.000",
+      "norma": "Art. 13 c.1 TUIR: imponibile 27.999,45 (RAL 30.833) sta nella lettera b) e da' 1.910,00; a 28.000,36 (RAL 30.834) passa alla c) e da' 1.909,81. Controprova che le due formule sono continue in 28.000. Agg. 10/12/2026: +65 euro di detrazione art. 13 c.1.1 TUIR (reddito tra 25.000 e 35.000), che il calcolo non applicava: il valore atteso era sbagliato dall origine (prima: { priceOut: 23846 })",
       "campi": { "importo": 30834, "tipo": "lordo", "mensilita": 13, "figli": 0, "coniuge": 0, "regione": "", "addRegionale": 1.73, "addComunale": 0.5 },
-      "attesi": { "priceOut": 23846 }
+      "attesi": { "priceOut": 23911 }
     },
     {
       "file": "/lordonetto.html",
@@ -1332,9 +1353,9 @@
     {
       "file": "/lordonetto.html",
       "caso": "Controprova: scegliendo la regione l'addizionale regionale resta vuota apposta e il calcolo procede",
-      "norma": "Il campo viene svuotato e disabilitato dal selettore della regione, perche' l'aliquota la calcolano i suoi scaglioni: li' il vuoto e' lo stato giusto. Stessi valori del caso Campania gia' in suite: 30.000 di RAL, addizionale comunale a zero",
+      "norma": "Il campo viene svuotato e disabilitato dal selettore della regione, perche' l'aliquota la calcolano i suoi scaglioni: li' il vuoto e' lo stato giusto. Stessi valori del caso Campania gia' in suite: 30.000 di RAL, addizionale comunale a zero. Agg. 10/12/2026: +65 euro di detrazione art. 13 c.1.1 TUIR (reddito tra 25.000 e 35.000), che il calcolo non applicava: il valore atteso era sbagliato dall origine (prima: { priceOut: 23334 })",
       "campi": { "importo": 30000, "tipo": "lordo", "mensilita": 13, "figli": 0, "coniuge": 0, "regione": "campania", "addRegionale": "", "addComunale": 0 },
-      "attesi": { "priceOut": 23334 }
+      "attesi": { "priceOut": 23399 }
     },
     {
       "file": "/lordonetto.html",
@@ -1367,30 +1388,30 @@
     {
       "file": "/lordonetto.html",
       "caso": "Lazio, sotto la soglia: aliquota unica 1,73% e nessuna detrazione da applicare",
-      "norma": "Art. 2 c. 2 L.R. Lazio 20 del 31/12/2025: per imponibile non superiore a 28.000 euro l'aliquota e' 1,73%. Con RAL 30.000 l'imponibile e' 27.243 e la detrazione del comma 3 non entra in gioco",
+      "norma": "Art. 2 c. 2 L.R. Lazio 20 del 31/12/2025: per imponibile non superiore a 28.000 euro l'aliquota e' 1,73%. Con RAL 30.000 l'imponibile e' 27.243 e la detrazione del comma 3 non entra in gioco. Agg. 10/12/2026: +65 euro di detrazione art. 13 c.1.1 TUIR (reddito tra 25.000 e 35.000), che il calcolo non applicava: il valore atteso era sbagliato dall origine (prima: { priceOut: 23485, irpefOut: 3758 })",
       "campi": { "importo": 30000, "tipo": "lordo", "mensilita": 13, "figli": 0, "coniuge": 0, "regione": "lazio", "addComunale": 0 },
-      "attesi": { "priceOut": 23485, "irpefOut": 3758 }
+      "attesi": { "priceOut": 23550, "irpefOut": 3693 }
     },
     {
       "file": "/lordonetto.html",
       "caso": "Lazio: nella fascia 28.001-30.000 spettano 60 euro di detrazione",
-      "norma": "Art. 2 c. 3 L.R. Lazio 20 del 31/12/2025: detrazione di 60,00 euro per imponibile compreso fra 28.001 e 30.000 euro. Con RAL 33.000 l'imponibile e' 29.967,30, dentro la fascia",
+      "norma": "Art. 2 c. 3 L.R. Lazio 20 del 31/12/2025: detrazione di 60,00 euro per imponibile compreso fra 28.001 e 30.000 euro. Con RAL 33.000 l'imponibile e' 29.967,30, dentro la fascia. Agg. 10/12/2026: +65 euro di detrazione art. 13 c.1.1 TUIR (reddito tra 25.000 e 35.000), che il calcolo non applicava: il valore atteso era sbagliato dall origine (prima: { priceOut: 24919, irpefOut: 5048 })",
       "campi": { "importo": 33000, "tipo": "lordo", "mensilita": 13, "figli": 0, "coniuge": 0, "regione": "lazio", "addComunale": 0 },
-      "attesi": { "priceOut": 24919, "irpefOut": 5048 }
+      "attesi": { "priceOut": 24984, "irpefOut": 4983 }
     },
     {
       "file": "/lordonetto.html",
       "caso": "Lazio, confine da sopra: a 30.058 di imponibile la detrazione non spetta piu'",
-      "norma": "Cento euro di RAL in piu' portano l'imponibile a 30.058,11, oltre il limite della fascia. Lo scalino e' della norma: il netto scende di dieci euro a fronte di cento euro lordi in piu'",
+      "norma": "Cento euro di RAL in piu' portano l'imponibile a 30.058,11, oltre il limite della fascia. Lo scalino e' della norma: il netto scende di dieci euro a fronte di cento euro lordi in piu'. Agg. 10/12/2026: +65 euro di detrazione art. 13 c.1.1 TUIR (reddito tra 25.000 e 35.000), che il calcolo non applicava: il valore atteso era sbagliato dall origine (prima: { priceOut: 24909, irpefOut: 5149 })",
       "campi": { "importo": 33100, "tipo": "lordo", "mensilita": 13, "figli": 0, "coniuge": 0, "regione": "lazio", "addComunale": 0 },
-      "attesi": { "priceOut": 24909, "irpefOut": 5149 }
+      "attesi": { "priceOut": 24974, "irpefOut": 5084 }
     },
     {
       "file": "/lordonetto.html",
       "caso": "Umbria, sotto la soglia: le maggiorazioni non si applicano e resta l'1,23%",
-      "norma": "Art. 1 L.R. Umbria 2 dell'11/04/2025: le maggiorazioni dello 0,50% e dell'1,79% non si applicano a chi ha imponibile fino a 28.000 euro, che paga quindi 1,23%. Con RAL 30.000 l'imponibile e' 27.243",
+      "norma": "Art. 1 L.R. Umbria 2 dell'11/04/2025: le maggiorazioni dello 0,50% e dell'1,79% non si applicano a chi ha imponibile fino a 28.000 euro, che paga quindi 1,23%. Con RAL 30.000 l'imponibile e' 27.243. Agg. 10/12/2026: +65 euro di detrazione art. 13 c.1.1 TUIR (reddito tra 25.000 e 35.000), che il calcolo non applicava: il valore atteso era sbagliato dall origine (prima: { priceOut: 23621, irpefOut: 3622 })",
       "campi": { "importo": 30000, "tipo": "lordo", "mensilita": 13, "figli": 0, "coniuge": 0, "regione": "umbria", "addComunale": 0 },
-      "attesi": { "priceOut": 23621, "irpefOut": 3622 }
+      "attesi": { "priceOut": 23686, "irpefOut": 3557 }
     },
     {
       "file": "/lordonetto.html",
@@ -1444,9 +1465,9 @@
     {
       "file": "/lordonetto.html",
       "caso": "Coniuge: la maggiorazione di 30 euro della lettera b), fascia 34.700-35.000",
-      "norma": "Art. 12 c.1 lett. b) n. 3 TUIR: la detrazione per coniuge e' aumentata di 30 euro se il reddito complessivo supera 34.700 euro ma non 35.000. Con RAL 38.542 l'imponibile e' 34.999,99, appena dentro la fascia",
+      "norma": "Art. 12 c.1 lett. b) n. 3 TUIR: la detrazione per coniuge e' aumentata di 30 euro se il reddito complessivo supera 34.700 euro ma non 35.000. Con RAL 38.542 l'imponibile e' 34.999,99, appena dentro la fascia. Agg. 10/12/2026: +65 euro di detrazione art. 13 c.1.1 TUIR (reddito tra 25.000 e 35.000), che il calcolo non applicava: il valore atteso era sbagliato dall origine (prima: { priceOut: 28117, irpefOut: 6883 })",
       "campi": { "importo": 38542, "tipo": "lordo", "mensilita": 13, "figli": 0, "coniuge": 1, "regione": "", "addRegionale": 1.73, "addComunale": 0.5 },
-      "attesi": { "priceOut": 28117, "irpefOut": 6883 }
+      "attesi": { "priceOut": 28182, "irpefOut": 6818 }
     },
     {
       "file": "/lordonetto.html",
@@ -1521,16 +1542,16 @@
     {
       "file": "/lordonetto.html",
       "caso": "Campania: con almeno due figli a carico spettano 30 euro per ciascuno",
-      "norma": "MEF, disposizioni particolari Campania, art. 1 c. 2 L.R. 7 del 30/03/2022: ai soggetti con imponibile non superiore a 28.000 euro e con almeno due figli fiscalmente a carico spetta una detrazione di 30 euro per ciascun figlio. Con imponibile 25.426,80 e due figli sono 60 euro",
+      "norma": "MEF, disposizioni particolari Campania, art. 1 c. 2 L.R. 7 del 30/03/2022: ai soggetti con imponibile non superiore a 28.000 euro e con almeno due figli fiscalmente a carico spetta una detrazione di 30 euro per ciascun figlio. Con imponibile 25.426,80 e due figli sono 60 euro. Agg. 10/12/2026: +65 euro di detrazione art. 13 c.1.1 TUIR (reddito tra 25.000 e 35.000), che il calcolo non applicava: il valore atteso era sbagliato dall origine (prima: { priceOut: 23677, irpefOut: 1750 })",
       "campi": { "importo": 28000, "tipo": "lordo", "mensilita": 13, "figli": 2, "coniuge": 0, "regione": "campania", "addComunale": 0 },
-      "attesi": { "priceOut": 23677, "irpefOut": 1750 }
+      "attesi": { "priceOut": 23742, "irpefOut": 1685 }
     },
     {
       "file": "/lordonetto.html",
       "caso": "Campania, controprova: con un figlio solo la detrazione non spetta",
-      "norma": "MEF, disposizioni particolari Campania: la norma richiede almeno due figli fiscalmente a carico. Con un figlio solo l'addizionale regionale resta piena, e a cambiare rispetto al caso con due figli e' la sola detrazione IRPEF dell'art. 12",
+      "norma": "MEF, disposizioni particolari Campania: la norma richiede almeno due figli fiscalmente a carico. Con un figlio solo l'addizionale regionale resta piena, e a cambiare rispetto al caso con due figli e' la sola detrazione IRPEF dell'art. 12. Agg. 10/12/2026: +65 euro di detrazione art. 13 c.1.1 TUIR (reddito tra 25.000 e 35.000), che il calcolo non applicava: il valore atteso era sbagliato dall origine (prima: { priceOut: 22852, irpefOut: 2575 })",
       "campi": { "importo": 28000, "tipo": "lordo", "mensilita": 13, "figli": 1, "coniuge": 0, "regione": "campania", "addComunale": 0 },
-      "attesi": { "priceOut": 22852, "irpefOut": 2575 }
+      "attesi": { "priceOut": 22917, "irpefOut": 2510 }
     },
     {
       "file": "/lordonetto.html",
@@ -1591,9 +1612,9 @@
     {
       "file": "/lordonetto.html",
       "caso": "Sardegna: se la detrazione supera l'imposta l'addizionale si azzera, ma non nasce un credito",
-      "norma": "MEF, disposizioni particolari Sardegna: 'Se l'imposta dovuta e' minore della detrazione non sorge alcun credito d'imposta'. Con imponibile 27.243 l'addizionale all'1,23% e' 335,09 euro, meno dei 600 spettanti per tre figli minorenni: si ferma a zero e non diventa un rimborso",
+      "norma": "MEF, disposizioni particolari Sardegna: 'Se l'imposta dovuta e' minore della detrazione non sorge alcun credito d'imposta'. Con imponibile 27.243 l'addizionale all'1,23% e' 335,09 euro, meno dei 600 spettanti per tre figli minorenni: si ferma a zero e non diventa un rimborso. Agg. 10/12/2026: +65 euro di detrazione art. 13 c.1.1 TUIR (reddito tra 25.000 e 35.000), che il calcolo non applicava: il valore atteso era sbagliato dall origine (prima: { priceOut: 23956, irpefOut: 3287 })",
       "campi": { "importo": 30000, "tipo": "lordo", "mensilita": 13, "figli": 0, "figliMinori": 3, "coniuge": 0, "regione": "sardegna", "addComunale": 0 },
-      "attesi": { "priceOut": 23956, "irpefOut": 3287 }
+      "attesi": { "priceOut": 24021, "irpefOut": 3222 }
     },
     {
       "file": "/lordonetto.html",
@@ -1654,9 +1675,9 @@
     {
       "file": "/lordonetto.html",
       "caso": "Campania, controprova: i figli minorenni non entrano nei 30 euro",
-      "norma": "MEF, disposizioni particolari Campania: 'Ai fini della quantificazione e della ripartizione delle detrazioni si applicano le disposizioni previste dall'articolo 12 del DPR 917/1986', la cui lettera c) dal 2025 da' diritto solo per i figli fra i 21 e i 30 anni. I due minorenni non contano: la detrazione resta di 60 euro, come nel caso senza minorenni",
+      "norma": "MEF, disposizioni particolari Campania: 'Ai fini della quantificazione e della ripartizione delle detrazioni si applicano le disposizioni previste dall'articolo 12 del DPR 917/1986', la cui lettera c) dal 2025 da' diritto solo per i figli fra i 21 e i 30 anni. I due minorenni non contano: la detrazione resta di 60 euro, come nel caso senza minorenni. Agg. 10/12/2026: +65 euro di detrazione art. 13 c.1.1 TUIR (reddito tra 25.000 e 35.000), che il calcolo non applicava: il valore atteso era sbagliato dall origine (prima: { priceOut: 23677, irpefOut: 1750 })",
       "campi": { "importo": 28000, "tipo": "lordo", "mensilita": 13, "figli": 2, "figliMinori": 2, "coniuge": 0, "regione": "campania", "addComunale": 0 },
-      "attesi": { "priceOut": 23677, "irpefOut": 1750 }
+      "attesi": { "priceOut": 23742, "irpefOut": 1685 }
     },
     {
       "file": "/lordonetto.html",
@@ -2645,10 +2666,10 @@
     {
       "file": "/index.html",
       "caso": "La calcolatrice dell'hero mostra il numero del calcolatore, non una cifra decorativa",
-      "norma": "Stesso motore di lordonetto (js/busta-paga.js). Su 30.000 di RAL: contributi 9,19% = 2.757, imponibile 27.243, IRPEF lorda 27.243 x 23% = 6.265,89, detrazione art. 13 c.1 lett. b) TUIR = 1.910 + 1.190 x 0,0582 = 1.979,26, ulteriore detrazione L. 207/2024 = 1.000. IRPEF netta 3.286,63, netto annuo 23.956,37, su 13 mensilita' 1.842,80",
+      "norma": "Stesso motore di lordonetto (js/busta-paga.js). Su 30.000 di RAL: contributi 9,19% = 2.757, imponibile 27.243, IRPEF lorda 27.243 x 23% = 6.265,89, detrazione art. 13 c.1 lett. b) TUIR = 1.910 + 1.190 x 0,0582 = 1.979,26, ulteriore detrazione L. 207/2024 = 1.000. IRPEF netta 3.286,63, netto annuo 23.956,37, su 13 mensilita' 1.842,80. Agg. 10/12/2026: +65 euro di detrazione art. 13 c.1.1 TUIR (reddito tra 25.000 e 35.000), che il calcolo non applicava: il valore atteso era sbagliato dall origine (prima: { heroLordo: 30000, heroBadgeIrpef: 3287, heroBadgeNetto: 80 },)",
       "note": "E' il motivo per cui bustaPaga e' stata estratta in js/busta-paga.js: finche' l'hero ricopiava la formula poteva divergere dal calcolatore senza che nessuno se ne accorgesse. Se un giorno i due numeri si scostano, questo caso diventa rosso.",
       "campi": { "heroSlider": 30000 },
-      "attesi": { "heroLordo": 30000, "heroBadgeIrpef": 3287, "heroBadgeNetto": 80 },
+      "attesi": { "heroLordo": 30000, "heroBadgeIrpef": 3222, "heroBadgeNetto": 80 },
       "funzione": ""
     },
     {
@@ -2662,10 +2683,10 @@
     {
       "file": "/partitaiva.html",
       "caso": "Il termine di paragone e' il netto vero da dipendente, non un'IRPEF piatta al 27%",
-      "norma": "Stesso motore del calcolatore Stipendio Lordo/Netto (js/busta-paga.js). Su 30.000 di RAL: contributi 2.757, imponibile 27.243, IRPEF lorda 6.265,89, detrazione art. 13 c.1 lett. b) TUIR 1.979,26, ulteriore detrazione L. 207/2024 1.000. Netto 23.956",
+      "norma": "Stesso motore del calcolatore Stipendio Lordo/Netto (js/busta-paga.js). Su 30.000 di RAL: contributi 2.757, imponibile 27.243, IRPEF lorda 6.265,89, detrazione art. 13 c.1 lett. b) TUIR 1.979,26, ulteriore detrazione L. 207/2024 1.000. Netto 23.956. Agg. 10/12/2026: +65 euro di detrazione art. 13 c.1.1 TUIR (reddito tra 25.000 e 35.000), che il calcolo non applicava: il valore atteso era sbagliato dall origine (prima: { nettoDipOut: 23956 })",
       "note": "Con l'IRPEF piatta al 27% il netto da dipendente usciva 19.887: 4.069 euro in meno, tutti a favore della partita IVA, su un calcolatore che esiste per mettere a confronto le due strade.",
       "campi": { "fatturato": 35000, "categoria": "0.78", "regime": "0.15", "ral": 30000, "spesePiva": 1500 },
-      "attesi": { "nettoDipOut": 23956 }
+      "attesi": { "nettoDipOut": 24021 }
     },
     {
       "file": "/partitaiva.html",
@@ -2780,31 +2801,31 @@
     {
       "file": "/embed.html",
       "caso": "Il widget produce lo stesso netto del calcolatore da cui deriva",
-      "norma": "Stesso motore di lordonetto.html (js/busta-paga.js): IRPEF 23/33/43% su 28.000 e 50.000 (L. 199/2025 art. 1 c.3), detrazione art. 13 TUIR sull'imponibile, taglio del cuneo L. 207/2024. La Calabria ha aliquota regionale unica 1,73% su ogni scaglione, quindi equivale all'1,73% digitato a mano nel caso gemello di lordonetto",
+      "norma": "Stesso motore di lordonetto.html (js/busta-paga.js): IRPEF 23/33/43% su 28.000 e 50.000 (L. 199/2025 art. 1 c.3), detrazione art. 13 TUIR sull'imponibile, taglio del cuneo L. 207/2024. La Calabria ha aliquota regionale unica 1,73% su ogni scaglione, quindi equivale all'1,73% digitato a mano nel caso gemello di lordonetto. Agg. 10/12/2026: +65 euro di detrazione art. 13 c.1.1 TUIR (reddito tra 25.000 e 35.000), che il calcolo non applicava: il valore atteso era sbagliato dall origine (prima: { rNetto: 23349, rIrpef: 3894, rInps: 2757, netMese: 1796 })",
       "note": "Il valore atteso NON viene dal widget: e' quello gia' verificato del caso di lordonetto con gli stessi ingressi (priceOut 23349, irpefOut 3894, inpsOut 2757). Se i due divergono la divergenza e' fra pagina e widget, che e' precisamente cio' che questo caso esiste per impedire. Il netto mensile e' 23.348,85 / 13 = 1.795,99, arrotondato a 1.796 dalla formattazione senza decimali.",
       "funzione": "",
       "campi": { "ral": 30000, "mensilita": 13, "regione": "calabria", "figli": 0, "coniuge": 0, "addComunale": 0.5 },
-      "attesi": { "rNetto": 23349, "rIrpef": 3894, "rInps": 2757, "netMese": 1796 }
+      "attesi": { "rNetto": 23414, "rIrpef": 3829, "rInps": 2757, "netMese": 1801 }
     },
     {
       "file": "/embed.html",
       "caso": "Controprova: sopra la soglia del cuneo la riga sparisce invece di restare col valore vecchio",
-      "norma": "L. 207/2024 art. 1 commi 4-9: la somma esente spetta fino a 20.000 euro di imponibile. Con RAL 30.000 l'imponibile e' 30.000 - 2.757 = 27.243, oltre la soglia, quindi la somma esente e' zero e la voce non si applica",
+      "norma": "L. 207/2024 art. 1 commi 4-9: la somma esente spetta fino a 20.000 euro di imponibile. Con RAL 30.000 l'imponibile e' 30.000 - 2.757 = 27.243, oltre la soglia, quindi la somma esente e' zero e la voce non si applica. Agg. 10/12/2026: +65 euro di detrazione art. 13 c.1.1 TUIR (reddito tra 25.000 e 35.000), che il calcolo non applicava: il valore atteso era sbagliato dall origine (prima: { rNetto: 23349 },)",
       "note": "Il caso gemello sotto soglia (RAL 20.000) verifica che la riga compaia; questo verifica che sparisca, che e' la meta' che mancava. Si parte DA 20.000, dove il taglio spetta e la riga si riempie, e solo dopo si passa a 30.000: e' l'ordine che smaschera il difetto vero, perche' .t-row{display:grid} sovrascriveva il display:none dell'attributo hidden e la riga restava a schermo col valore di prima, 785 euro dichiarati a chi non ne ha diritto. Partendo direttamente da 30.000 la cella sarebbe stata vuota e il caso avrebbe potuto passare col difetto ancora in piedi.",
       "funzione": "",
       "campi": { "ral": 20000, "mensilita": 13, "regione": "calabria", "figli": 0, "coniuge": 0, "addComunale": 0.5 },
       "pre": ["var _r=document.getElementById('ral');_r.value=30000;_r.dispatchEvent(new Event('input',{bubbles:true}))"],
-      "attesi": { "rNetto": 23349 },
+      "attesi": { "rNetto": 23414 },
       "nascosti": ["rowBonus"]
     },
     {
       "file": "/embed.html",
       "caso": "Regione con scaglioni progressivi: la Campania non e' un'aliquota unica",
-      "norma": "Addizionale regionale Campania 2026 (Dipartimento delle Finanze): 1,73% fino a 15.000, 2,96% da 15.000 a 28.000. Su imponibile 27.243 fa 259,50 + 362,39 = 621,89, non 27.243 x 2,96%",
+      "norma": "Addizionale regionale Campania 2026 (Dipartimento delle Finanze): 1,73% fino a 15.000, 2,96% da 15.000 a 28.000. Su imponibile 27.243 fa 259,50 + 362,39 = 621,89, non 27.243 x 2,96%. Agg. 10/12/2026: +65 euro di detrazione art. 13 c.1.1 TUIR (reddito tra 25.000 e 35.000), che il calcolo non applicava: il valore atteso era sbagliato dall origine (prima: { rNetto: 23334 })",
       "note": "Controprova dell'elenco regioni: il widget legge REGIONI dal modulo condiviso, quindi questo caso fallisce anche se qualcuno ricopia l'elenco dentro il widget e la copia si scosta. Atteso preso dal caso gia' verificato di lordonetto (priceOut 23334).",
       "funzione": "",
       "campi": { "ral": 30000, "mensilita": 13, "regione": "campania", "figli": 0, "coniuge": 0, "addComunale": 0 },
-      "attesi": { "rNetto": 23334 }
+      "attesi": { "rNetto": 23399 }
     },
     {
       "file": "/embed.html",

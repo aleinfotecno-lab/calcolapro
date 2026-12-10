@@ -50,7 +50,7 @@
           "name": "Alessandro Signorile",
           "url": "https://calcolapro.it/about.html"
         },
-        "dateModified": "2026-08-21"
+        "dateModified": "2026-12-10"
       },
       {
         "@type": "FAQPage",
@@ -256,7 +256,7 @@
     <p class="page-subtitle">Calcola il rendimento netto dei tuoi BFP con tassazione agevolata 12,5%. Confronta con conto deposito e scopri quanto risparmi sulle tasse. Gratis e immediato.</p>
     <div class="article-meta">
       <span>✍️ Autore: <a href="about.html">Alessandro Signorile</a></span>
-      <span>📅 Aggiornato il 21/08/2026</span>
+      <span>📅 Aggiornato il 10/12/2026</span>
     </div>
   </div>
 </div>
@@ -287,11 +287,11 @@
       <div class="field">
         <label for="tipoBfp">Tipo di BFP</label>
         <select id="tipoBfp" onchange="onTipoChange()" aria-describedby="tipoBfp-help">
-          <option value="3anni">Buono Ordinario (20 anni, il più diffuso)</option>
-          <option value="flessibili">BFP Flessibili 18 mesi</option>
-          <option value="risparmio">BFP Risparmio Semplice 5 anni</option>
-          <option value="4x4">Buono 3x4 (12 anni, rate crescenti + premio fedeltà)</option>
-          <option value="minori">BFP Dedicati Minori (tasso variabile in base all'età, fino a 18 anni)</option>
+          <option value="3anni">Buono ordinario 20 anni (tasso indicativo)</option>
+          <option value="flessibili">Buono Diciottomesi (non più in emissione)</option>
+          <option value="risparmio">Buono 4 anni risparmiosemplice (1,25%)</option>
+          <option value="4x4">Buono 3x4 (12 anni, non più in emissione)</option>
+          <option value="minori">Buono dedicato ai minori (5%, serie dal 22/09/2026, scade ai 18 anni)</option>
           <option value="custom">Personalizzato (inserisci tasso e durata)</option>
         </select>
         <span class="hint" id="tipoBfp-help">Seleziona il tipo: il calcolatore preimposta tasso indicativo e durata</span>
@@ -495,21 +495,19 @@
       <li><strong>Capitale:</strong> €10.000 · <strong>Tasso lordo:</strong> 3% · <strong>Durata:</strong> 3 anni</li>
       <li><strong>Interessi lordi:</strong> 10.000 × [(1,03)³ − 1] = <strong>€ 927,27</strong></li>
       <li><strong>Ritenuta 12,5%:</strong> 927,27 × 0,125 = <strong>€ 115,91</strong></li>
-      <li><strong>Imposta bollo 0,20%:</strong> 10.000 × 0,002 × 3 = <strong>€ 60,00</strong></li>
-      <li><strong>Interessi netti:</strong> 927,27 − 115,91 − 60 = <strong>€ 751,36</strong> (7,51% in 3 anni)</li>
+      <li><strong>Imposta bollo 0,20%:</strong> sul valore di rimborso di ogni 31 dicembre, (10.300 + 10.609 + 10.927,27) × 0,002 = <strong>€ 63,67</strong></li>
+      <li><strong>Interessi netti:</strong> 927,27 − 115,91 − 63,67 = <strong>€ 747,69</strong> (7,48% in 3 anni)</li>
     </ul>
     <p>Con un conto deposito allo stesso 3%, la ritenuta sarebbe stata del 26%: €241,09 vs €115,91 del BFP. La differenza fiscale di <strong>€125,18</strong> va direttamente nelle tue tasche grazie alla tassazione agevolata dei buoni postali.</p>
 
     <h3>Tipi di Buoni Fruttiferi Postali nel 2026</h3>
-    <p>Poste Italiane offre diverse tipologie, con tassi <strong>aggiornati ogni mese</strong> sul sito poste.it:</p>
+    <p>L'offerta cambia spesso: Cassa Depositi e Prestiti emette nuove serie più volte l'anno e alcuni buoni restano in collocamento solo poche settimane. A dicembre 2026 Poste Italiane propone:</p>
     <ul>
-      <li><strong>Buono Ordinario:</strong> il più diffuso. Durata 20 anni, tasso fisso crescente, capitalizzazione composta. Rimborso anticipato possibile dopo 12 mesi.</li>
-      <li><strong>BFP Flessibili 18 mesi:</strong> durata breve, ottima liquidità. Per obiettivi a breve termine.</li>
-      <li><strong>BFP Risparmio Semplice 5 anni:</strong> durata di 5 anni con accredito interessi progressivo.</li>
-      <li><strong>Buono 3x4 (Rinnova 3x4):</strong> durata 12 anni con tassi crescenti a ogni triennio, più un premio fedeltà del 6% a scadenza. Per orizzonti medio-lunghi.</li>
-      <li><strong>BFP Dedicati Minori:</strong> intestati a minori di 18 anni, tasso variabile in base all'età del minore alla sottoscrizione (più alto quanto prima si sottoscrive). Esente da imposta di successione, come tutti i BFP.</li>
-      <li><strong>Buono Indicizzato Inflazione:</strong> durata 10 anni, tasso fisso crescente più una componente variabile legata all'inflazione italiana.</li>
+      <li><strong>Buono 4 anni risparmiosemplice:</strong> durata 4 anni, tasso fisso dell'1,25% annuo lordo a scadenza, che sale all'1,50% (tasso premiale) dopo almeno 24 sottoscrizioni periodiche. Si acquista solo attivando il Piano risparmiosemplice.</li>
+      <li><strong>Buono Premium 4 anni:</strong> 4,00% annuo lordo a scadenza (serie TF004A261117), in collocamento dal 17 novembre al 29 dicembre 2026 e riservato a chi porta nuova liquidità. Gli interessi si ricevono solo a scadenza: con il rimborso anticipato viene restituito soltanto il capitale.</li>
+      <li><strong>Buono dedicato ai minori:</strong> intestato a un minore, scade al compimento dei 18 anni. Il tasso è <strong>fisso</strong>: lo fissa la serie in vigore alla sottoscrizione e dipende dalla durata, cioè da quanti anni mancano ai 18. La serie del 24 luglio 2026 andava dal 2,00% al 4,00% annuo lordo; quella emessa dal 22 settembre 2026 (TF118A260922) paga il 5,00% lordo per tutte le durate. Se rimborsato prima di 18 mesi non matura interessi.</li>
     </ul>
+    <p>Non sono più in emissione, e contano solo per chi li ha già: il <strong>Buono Diciottomesi</strong>, il <strong>Buono 3x4</strong> (anche il Rinnova Prima 3x4 Premio, prenotabile fino al 16 novembre 2026) e il <strong>Buono Inflazione</strong>. Le voci corrispondenti del calcolatore servono a stimare buoni già sottoscritti: il tasso giusto è quello della serie riportata sul titolo.</p>
     <p style="font-size:13px;color:var(--text-muted);">Tutti i BFP sono <strong>esenti da imposta di successione</strong> e i tassi indicati sono indicativi: variano con nuove serie emesse ogni 1-3 mesi da Cassa Depositi e Prestiti. Verifica sempre il Foglio Informativo aggiornato su poste.it o cdp.it prima di sottoscrivere.</p>
 
     <h3>BFP vs conto deposito: quando conviene ciascuno?</h3>
@@ -517,7 +515,7 @@
       <li><strong>A tassi simili:</strong> il BFP vince sempre per la fiscalità agevolata.</li>
       <li><strong>Regola pratica:</strong> il conto deposito pareggia il BFP quando offre un tasso lordo circa il <strong>18% superiore</strong> — a parità di netto il rapporto fra i due tassi è 0,875/0,74. Esempio: BFP al 3% su tre anni → il CD deve offrire ~3,53% lordo.</li>
       <li><strong>Per importi sopra €100.000:</strong> i BFP sono preferibili — garantiti dallo Stato senza limiti (vs FITD max €100.000 per banca).</li>
-      <li><strong>Per i minori:</strong> il BFP Dedicati Minori è la scelta ideale per un capitale vincolato fino ai 18 anni.</li>
+      <li><strong>Per i minori:</strong> il Buono dedicato ai minori è la scelta ideale per un capitale vincolato fino ai 18 anni.</li>
     </ul>
   </div>
 
@@ -615,9 +613,9 @@ document.querySelectorAll('.footer-year').forEach(function(el){el.textContent=ne
 var BFP_CONFIG = {
   '3anni':    { rate: 2.50, years: 20 },
   'flessibili':{ rate: 1.50, years: 1.5 },
-  'risparmio': { rate: 2.75, years: 5 },
+  'risparmio': { rate: 1.25, years: 4 },   // Buono 4 anni risparmiosemplice (Poste, dic. 2026)
   '4x4':       { rate: 2.87, years: 12 },
-  'minori':    { rate: 2.50, years: 18 },
+  'minori':    { rate: 5.00, years: 18 },   // serie TF118A260922 dal 22/09/2026: 5% per tutte le durate
   'custom':    { rate: null, years: null }
 };
 

@@ -50,7 +50,7 @@
       "name": "Alessandro Signorile",
       "url": "https://calcolapro.it/about.html"
     },
-    "dateModified": "2026-08-20"
+    "dateModified": "2026-12-10"
   }
   </script>
   <script type="application/ld+json">
@@ -79,7 +79,7 @@
         "name": "Gli interessi di mora vanno in fattura?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sì, se decidi di emetterli formalmente. Gli interessi di mora costituiscono un corrispettivo imponibile IVA se pagati da soggetti passivi. Emetti una nota di debito separata con dicitura \"interessi di mora ex D.Lgs. 231/2002\" e specifica il periodo di maturazione. L'indennità forfettaria è invece esente IVA (compensazione danni, non corrispettivo)."
+          "text": "Sì, se vuoi documentarli: emetti una nota di debito (o fattura) separata con dicitura \"interessi di mora ex D.Lgs. 231/2002\" e il periodo di maturazione, ma senza IVA. Gli interessi moratori sono esclusi dalla base imponibile IVA (art. 15, comma 1, n. 1, DPR 633/1972): sul documento indica l'esclusione ex art. 15 e, se l'importo supera 77,47 €, applica la marca da bollo da 2 €. Anche l'indennità forfettaria di 40 € è fuori campo IVA, perché ha natura risarcitoria e non è un corrispettivo."
         }
       },
       {
@@ -95,7 +95,7 @@
         "name": "Come si calcolano gli interessi di mora su una fattura non pagata?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Per le transazioni commerciali (B2B), si applica il D.Lgs. 231/2002: gli interessi di mora decorrono automaticamente dal giorno successivo alla scadenza pattuita (o ai 30 giorni dalla data fattura se non concordato). Il tasso è: tasso di riferimento BCE semestralmente vigente + 8 punti percentuali. Formula: Interessi = Capitale × (Tasso mora / 365) × Giorni di ritardo."
+          "text": "Per le transazioni commerciali (B2B), si applica il D.Lgs. 231/2002: gli interessi di mora decorrono automaticamente dal giorno successivo alla scadenza pattuita (o, se il termine non è pattuito, dopo 30 giorni dal ricevimento della fattura da parte del debitore: art. 4, comma 2, D.Lgs. 231/2002). Il tasso è: tasso di riferimento BCE semestralmente vigente + 8 punti percentuali. Formula: Interessi = Capitale × (Tasso mora / 365) × Giorni di ritardo."
         }
       },
       {
@@ -272,7 +272,7 @@
       <p class="page-subtitle">Hai una fattura non pagata? Calcola gli interessi di mora maturati secondo il D.Lgs. 231/2002 (transazioni commerciali: tasso BCE + 8%) oppure al tasso legale MEF (crediti civili tra privati). Inclusa l'indennità forfettaria di recupero del credito.</p>
       <div class="article-meta">
         <span>✍️ Autore: <a href="about.html">Alessandro Signorile</a></span>
-        <span>📅 Aggiornato il 20/08/2026</span>
+        <span>📅 Aggiornato il 10/12/2026</span>
       </div>
     </div>
   </div>
@@ -482,7 +482,7 @@
       <p>Se hai una fattura non pagata entro i termini concordati, hai il diritto di richiedere gli <strong>interessi di mora</strong> senza bisogno di messa in mora formale — almeno nelle transazioni commerciali. Ecco tutto quello che devi sapere, un tema che riguarda da vicino anche chi opera in <a href="guida-regime-forfettario.html">regime forfettario</a>.</p>
 
       <h3>Il D.Lgs. 231/2002: la norma di riferimento per i pagamenti B2B</h3>
-      <p>Il Decreto Legislativo 231/2002 recepisce la Direttiva europea 2011/7/UE sui ritardi nei pagamenti nelle transazioni commerciali. Si applica a tutte le transazioni tra imprese (B2B) e tra imprese e PA, e stabilisce che:</p>
+      <p>Il Decreto Legislativo 231/2002 ha recepito la Direttiva 2000/35/CE ed è stato poi modificato dal D.Lgs. 192/2012, che ha recepito la Direttiva 2011/7/UE sui ritardi nei pagamenti nelle transazioni commerciali. Si applica a tutte le transazioni tra imprese (B2B) e tra imprese e PA, e stabilisce che:</p>
       <ul style="margin:12px 0 12px 20px;line-height:2.2;color:var(--text-muted);font-size:15px;">
         <li>Gli interessi di mora <strong>decorrono automaticamente</strong> dalla scadenza, senza bisogno di sollecito formale</li>
         <li>Il tasso applicabile è <strong>BCE + 8 punti percentuali</strong></li>
@@ -494,7 +494,7 @@
       <h3>Come si calcola il tasso di mora commerciale</h3>
       <p>Il tasso di mora per transazioni commerciali è composto da due parti:</p>
       <ul style="margin:12px 0 12px 20px;line-height:2.2;color:var(--text-muted);font-size:15px;">
-        <li><strong>Tasso BCE</strong> (MRO — Main Refinancing Operations): pubblicato dalla Banca d'Italia ogni semestre (1° gennaio e 1° luglio), si riferisce all'ultimo tasso BCE in vigore al 31 dicembre e al 30 giugno</li>
+        <li><strong>Tasso di riferimento BCE</strong> (MRO — Main Refinancing Operations): è il tasso in vigore il primo giorno di calendario del semestre (1° gennaio o 1° luglio), comunicato dal Ministero dell'Economia e delle Finanze con avviso in Gazzetta Ufficiale (art. 5 D.Lgs. 231/2002)</li>
         <li><strong>Spread fisso: +8%</strong> (stabilito dalla norma, invariabile)</li>
       </ul>
       <p>Esempio pratico: se il ritardo matura nel 2° semestre 2026, il tasso di riferimento è il 2,40% e quindi il tasso di mora è: <strong>2,40% + 8% = 10,40% annuo</strong>. Lo stesso tasso di riferimento BCE incide anche sui rendimenti dei <a href="calcolatore-interessi-conto-deposito.html">conti deposito</a>.</p>
@@ -515,7 +515,7 @@
         </div>
         <div class="faq-item">
           <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">Gli interessi di mora vanno in fattura?<span class="faq-arrow">▾</span></button>
-          <div class="faq-answer">Sì, se decidi di emetterli formalmente. Gli interessi di mora costituiscono un corrispettivo imponibile IVA se pagati da soggetti passivi. Emetti una nota di debito separata con dicitura "interessi di mora ex D.Lgs. 231/2002" e specifica il periodo di maturazione. L'indennità forfettaria è invece esente IVA (compensazione danni, non corrispettivo).</div>
+          <div class="faq-answer">Sì, se vuoi documentarli: emetti una nota di debito (o fattura) separata con dicitura "interessi di mora ex D.Lgs. 231/2002" e il periodo di maturazione, ma senza IVA. Gli interessi moratori sono esclusi dalla base imponibile IVA (art. 15, comma 1, n. 1, DPR 633/1972): sul documento indica l'esclusione ex art. 15 e, se l'importo supera 77,47 €, applica la marca da bollo da 2 €. Anche l'indennità forfettaria di 40 € è fuori campo IVA, perché ha natura risarcitoria e non è un corrispettivo.</div>
         </div>
         <div class="faq-item">
           <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">Il D.Lgs. 231/2002 si applica anche ai contratti con privati consumatori?<span class="faq-arrow">▾</span></button>
@@ -523,7 +523,7 @@
         </div>
         <div class="faq-item">
           <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">Come si calcolano gli interessi di mora su una fattura non pagata?<span class="faq-arrow">▾</span></button>
-          <div class="faq-answer">Per le transazioni commerciali (B2B), si applica il D.Lgs. 231/2002: gli interessi di mora decorrono automaticamente dal giorno successivo alla scadenza pattuita (o ai 30 giorni dalla data fattura se non concordato). Il tasso è: tasso di riferimento BCE semestralmente vigente + 8 punti percentuali. Formula: Interessi = Capitale × (Tasso mora / 365) × Giorni di ritardo.</div>
+          <div class="faq-answer">Per le transazioni commerciali (B2B), si applica il D.Lgs. 231/2002: gli interessi di mora decorrono automaticamente dal giorno successivo alla scadenza pattuita (o, se il termine non è pattuito, dopo 30 giorni dal ricevimento della fattura da parte del debitore: art. 4, comma 2, D.Lgs. 231/2002). Il tasso è: tasso di riferimento BCE semestralmente vigente + 8 punti percentuali. Formula: Interessi = Capitale × (Tasso mora / 365) × Giorni di ritardo.</div>
         </div>
         <div class="faq-item">
           <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">Qual è il tasso di mora per le transazioni commerciali nel 2026?<span class="faq-arrow">▾</span></button>
@@ -558,6 +558,7 @@
         <li><a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2002-10-09;231" target="_blank" rel="noopener">Normattiva — Decreto Legislativo 9 ottobre 2002, n. 231</a></li>
         <li><a href="https://www.bancaditalia.it/compiti/polmon-garanzie/tassi-eurosistema/index.html" target="_blank" rel="noopener">Banca d'Italia — Tassi dell'Eurosistema</a></li>
         <li><a href="https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.progressivo=0&amp;art.idArticolo=1284&amp;art.versione=10&amp;art.codiceRedazionale=042U0262&amp;art.dataPubblicazioneGazzetta=1942-04-04&amp;art.idGruppo=159&amp;art.idSottoArticolo1=10&amp;art.idSottoArticolo=1&amp;art.flagTipoArticolo=2" target="_blank" rel="noopener">Gazzetta Ufficiale — Codice Civile, art. 1284 (saggio degli interessi)</a></li>
+        <li><a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1972-10-26;633" target="_blank" rel="noopener">Normattiva — D.P.R. 633/1972, art. 15: interessi moratori esclusi dalla base imponibile IVA</a></li>
       </ul>
       <span class="src-note">Fonti consultate a luglio 2026.</span>
     </div>
@@ -778,7 +779,7 @@
       // Testo
       const dtS = dataS.toLocaleDateString('it-IT');
       const dtP = dataP.toLocaleDateString('it-IT');
-      const testoCommerciale = tipo === 'commerciale' ? `\nAi sensi del D.Lgs. 231/2002 di attuazione della Direttiva 2011/7/UE, con la presente si richiedono gli interessi di mora maturati automaticamente sulla somma di ${fmt(capitale)} non corrisposta alla scadenza del ${dtS}.
+      const testoCommerciale = tipo === 'commerciale' ? `\nAi sensi del D.Lgs. 231/2002, come modificato dal D.Lgs. 192/2012 di attuazione della Direttiva 2011/7/UE, con la presente si richiedono gli interessi di mora maturati automaticamente sulla somma di ${fmt(capitale)} non corrisposta alla scadenza del ${dtS}.
 
 Dettaglio:
 • Giorni di ritardo: ${giorni} (dal ${dtS} al ${dtP})
